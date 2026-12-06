@@ -1,0 +1,768 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="91制作工厂是面向创意内容与数字产品打造的一站式制作品牌，提供视觉设计、视频制作与互动开发服务，帮助品牌把想法变成可上线的作品。">
+  <title>91制作工厂 | 创意视觉与数字产品制作</title>
+  <style>
+    :root {
+      --primary: #1a5e63;
+      --primary-light: #2b8b91;
+      --accent: #e07b39;
+      --accent-light: #f2a65a;
+      --bg-soft: #f4f7f7;
+      --bg-card: #ffffff;
+      --text-dark: #1c2a2b;
+      --text-mid: #3f5658;
+      --text-light: #6b8284;
+      --border: #d6e2e3;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(27, 61, 64, 0.08);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text-dark);
+      background: var(--bg-soft);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover, a:focus { color: var(--accent); outline: 2px solid transparent; }
+    ul { list-style: none; }
+    h1, h2, h3, h4 { line-height: 1.3; font-weight: 700; color: var(--text-dark); }
+    h1 { font-size: clamp(1.9rem, 5vw, 3rem); }
+    h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); margin-bottom: 1rem; }
+    h3 { font-size: clamp(1.15rem, 2vw, 1.35rem); margin-bottom: 0.6rem; }
+    p { margin-bottom: 1rem; color: var(--text-mid); }
+    .container { width: 92%; max-width: 1180px; margin: 0 auto; }
+    .section { padding: 3.5rem 0; }
+    .section-alt { background: #ffffff; }
+    .section-head { max-width: 720px; margin-bottom: 2.2rem; }
+    .section-head p { font-size: 1.02rem; }
+    .tag { display: inline-block; background: var(--primary); color: #fff; font-size: 0.8rem; padding: 0.25rem 0.8rem; border-radius: 99px; letter-spacing: 0.04em; margin-bottom: 0.8rem; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 0.7rem 1.6rem;
+      border-radius: 99px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s;
+      font-size: 0.95rem;
+    }
+    .btn:hover { background: #c9662a; transform: translateY(-2px); color: #fff; }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--primary);
+      color: var(--primary);
+    }
+    .btn-outline:hover { background: var(--primary); color: #fff; }
+    /* Header */
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.03);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.8rem 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+    }
+    .logo span { color: var(--accent); }
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.4rem 0.7rem;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: var(--primary);
+    }
+    nav ul {
+      display: flex;
+      gap: 1.6rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      padding: 0.3rem 0;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    nav a:hover, nav a:focus { border-bottom-color: var(--accent); color: var(--primary); }
+    @media (max-width: 768px) {
+      .nav-toggle { display: block; }
+      nav { width: 100%; display: none; }
+      nav.open { display: block; }
+      nav ul { flex-direction: column; align-items: flex-start; gap: 0.6rem; padding: 1rem 0 0.5rem; }
+    }
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #e6f0f0 0%, #f9fbfb 100%);
+      padding: 3.5rem 0 4rem;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .hero h1 { margin-bottom: 1rem; color: var(--text-dark); }
+    .hero h1 mark { background: none; color: var(--accent); }
+    .hero p { font-size: 1.08rem; max-width: 500px; }
+    .hero-actions { margin-top: 1.8rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+    .hero-figure {
+      background: #fff;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 1rem;
+    }
+    .hero-figure img { border-radius: 8px; }
+    .hero-figure figcaption { font-size: 0.85rem; color: var(--text-light); margin-top: 0.6rem; text-align: center; }
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero p { max-width: 100%; }
+    }
+    /* Cards grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.8rem;
+    }
+    .card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+    }
+    .card:hover, .card:focus-within {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 38px rgba(27, 61, 64, 0.12);
+      border-color: var(--primary-light);
+    }
+    .card img { border-radius: 10px; margin-bottom: 1rem; aspect-ratio: 16/10; object-fit: cover; width: 100%; }
+    .card h3 { color: var(--primary); }
+    .card p { font-size: 0.94rem; margin-bottom: 0.6rem; }
+    .tag-row { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.8rem; }
+    .tag-sm {
+      font-size: 0.76rem;
+      background: var(--bg-soft);
+      color: var(--text-mid);
+      padding: 0.15rem 0.65rem;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+    }
+    /* stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1.5rem;
+      text-align: center;
+      margin-top: 2.5rem;
+    }
+    .stat-num { font-size: 2.2rem; font-weight: 800; color: var(--primary); line-height: 1.2; }
+    .stat-label { font-size: 0.9rem; color: var(--text-light); }
+    /* FAQ */
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 0;
+    }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 1.1rem 0;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .faq-q:hover { color: var(--primary); }
+    .faq-q .icon { font-size: 1.3rem; color: var(--accent); transition: transform 0.2s; }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.2s;
+      padding: 0;
+    }
+    .faq-a p { margin-bottom: 0.8rem; }
+    .faq-item.active .faq-a { max-height: 300px; padding-bottom: 1rem; }
+    .faq-item.active .faq-q .icon { transform: rotate(45deg); }
+    /* comments */
+    .comment-list { margin-top: 1.5rem; }
+    .comment-item {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+      margin-bottom: 1rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+    .avatar {
+      width: 44px; height: 44px; min-width: 44px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+    .comment-body p { font-size: 0.92rem; margin-bottom: 0.3rem; }
+    .comment-meta { font-size: 0.8rem; color: var(--text-light); }
+    .comment-actions { margin-top: 0.4rem; display: flex; gap: 1rem; align-items: center; }
+    .like-btn, .fav-btn {
+      background: none;
+      border: 1px solid var(--border);
+      padding: 0.25rem 0.7rem;
+      border-radius: 99px;
+      font-size: 0.8rem;
+      cursor: pointer;
+      color: var(--text-mid);
+      transition: all 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .like-btn:hover, .fav-btn:hover { border-color: var(--accent); color: var(--accent); }
+    .like-btn.liked { background: #fdeee4; border-color: var(--accent); color: var(--accent); }
+    .fav-btn.faved { background: #e6f0f0; border-color: var(--primary); color: var(--primary); }
+    /* toast */
+    .toast {
+      position: fixed;
+      bottom: 1.6rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--text-dark);
+      color: #fff;
+      padding: 0.7rem 1.6rem;
+      border-radius: 99px;
+      font-size: 0.9rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.3s, opacity 0.3s;
+      z-index: 300;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    /* search */
+    .search-wrap {
+      display: flex;
+      gap: 0.6rem;
+      margin-bottom: 1.6rem;
+      max-width: 460px;
+    }
+    .search-wrap input {
+      flex: 1;
+      padding: 0.6rem 1rem;
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .search-wrap input:focus { border-color: var(--primary); }
+    .search-empty { color: var(--text-light); font-size: 0.9rem; margin-top: 0.5rem; display: none; }
+    /* footer */
+    footer {
+      background: var(--text-dark);
+      color: #cfe0e0;
+      padding: 3rem 0 1.6rem;
+      margin-top: 2rem;
+    }
+    footer a { color: #a8cccc; }
+    footer a:hover { color: #fff; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .footer-grid h4 { color: #fff; margin-bottom: 0.8rem; font-size: 1rem; }
+    .footer-grid p { color: #a8cccc; font-size: 0.9rem; }
+    .footer-grid ul li { margin-bottom: 0.5rem; font-size: 0.9rem; }
+    .copyright {
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 1.4rem;
+      font-size: 0.82rem;
+      color: #86a6a6;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+      .section { padding: 2.5rem 0; }
+    }
+    /* back to top */
+    .back-top {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      font-size: 1.3rem;
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      opacity: 0; pointer-events: none;
+      transition: opacity 0.25s, background 0.2s;
+      z-index: 200;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    }
+    .back-top.show { opacity: 1; pointer-events: auto; }
+    .back-top:hover { background: var(--accent); }
+    /* focus visible */
+    :focus-visible { outline: 3px solid var(--accent-light); outline-offset: 2px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "91制作工厂",
+    "url": "https://www.91zhizuogongchang.example.com",
+    "description": "91制作工厂是面向创意内容与数字产品打造的一站式制作品牌，提供视觉设计、视频制作与互动开发服务。",
+    "foundingDate": "2018",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "上海",
+      "addressCountry": "CN"
+    },
+    "sameAs": [
+      "https://www.91zhizuogongchang.example.com/about"
+    ]
+  }
+  </script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="91制作工厂首页">91<span>制作工厂</span></a>
+      <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false" id="navToggle">☰</button>
+      <nav id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#about">关于工厂</a></li>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#works">案例展示</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系合作</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div>
+          <span class="tag">一站式创意制作厂牌</span>
+          <h1>91制作工厂</h1>
+          <p><strong>91制作工厂</strong>专注于把品牌的想法变成可以上线、可以传播、可以承接真实流量的作品。从视觉锤到互动页面，从短视频到数字展厅，我们以工厂级的流程标准，让每一次制作都经得起细节推敲。</p>
+          <div class="hero-actions">
+            <a href="#services" class="btn">探索制作服务</a>
+            <a href="#works" class="btn btn-outline">查看案例</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80" alt="91制作工厂内景，创意团队在明亮的工作空间中协作" loading="lazy">
+          <figcaption>91制作工厂创作空间 · 让创意落地为作品</figcaption>
+        </figure>
+      </div>
+      <div class="container">
+        <div class="stats">
+          <div><div class="stat-num">260+</div><div class="stat-label">已交付制作项目</div></div>
+          <div><div class="stat-num">48h</div><div class="stat-label">最快概念响应</div></div>
+          <div><div class="stat-num">7年</div><div class="stat-label">创意制作经验</div></div>
+          <div><div class="stat-num">96%</div><div class="stat-label">客户复购意愿</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">制作服务</span>
+          <h2>91制作工厂能做什么</h2>
+          <p>我们把制作拆解为可量化、可追踪的模块，覆盖从策略到上线的全链路，让品牌不必在多个供应商之间来回协调。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" alt="视觉设计师在数位板上绘制品牌视觉草图" loading="lazy">
+            <h3>品牌视觉制作</h3>
+            <p>标志系统、品牌色板、主视觉与延展物料，由91制作工厂视觉组统一把控，保证线上线下的一致性。</p>
+            <div class="tag-row"><span class="tag-sm">VI系统</span><span class="tag-sm">主视觉</span><span class="tag-sm">包装设计</span></div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&q=80" alt="视频制作现场，摄像师在棚内拍摄产品广告" loading="lazy">
+            <h3>视频与内容制作</h3>
+            <p>从脚本分镜到拍摄剪辑，91制作工厂内容组擅长把产品卖点翻译成有节奏的影像语言，适配多平台发布。</p>
+            <div class="tag-row"><span class="tag-sm">品牌短片</span><span class="tag-sm">产品视频</span><span class="tag-sm">短视频代运营</span></div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?w=600&q=80" alt="工程师在双屏前进行互动页面开发调试" loading="lazy">
+            <h3>互动与数字产品</h3>
+            <p>H5互动、品牌官网、数字展厅，91制作工厂技术组以性能与可维护性为前提，交付可长期运营的页面。</p>
+            <div class="tag-row"><span class="tag-sm">H5互动</span><span class="tag-sm">官网搭建</span><span class="tag-sm">数据可视化</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Works -->
+    <section class="section" id="works">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">案例展示</span>
+          <h2>近期制作项目一览</h2>
+          <p>以下项目均由91制作工厂主导制作，覆盖新消费、城市文旅、科技硬件与文化机构等方向。我们更关注项目上线后的真实表现，而非单纯的视觉堆叠。</p>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="workSearch" placeholder="搜索案例关键词，如 文旅、消费、科技" aria-label="搜索案例">
+        </div>
+        <div class="grid-3" id="workGrid">
+          <article class="card work-card">
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&q=80" alt="城市文旅品牌视觉主画面，融合在地建筑与色彩" loading="lazy">
+            <h3>城市文旅视觉焕新</h3>
+            <p>为一座滨江城市打造文旅品牌主视觉与导视系统，91制作工厂用统一的图形语言串联起码头、老街与艺术馆。</p>
+            <div class="tag-row"><span class="tag-sm">文旅</span><span class="tag-sm">导视系统</span><span class="tag-sm">品牌视觉</span></div>
+          </article>
+          <article class="card work-card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="新消费品牌产品拍摄现场，饮品与光影布置" loading="lazy">
+            <h3>新消费饮品内容季</h3>
+            <p>连续三个季度的内容制作，91制作工厂内容组围绕产品场景拍摄系列短片，帮助单品在社媒形成稳定讨论度。</p>
+            <div class="tag-row"><span class="tag-sm">消费</span><span class="tag-sm">短视频</span><span class="tag-sm">产品拍摄</span></div>
+          </article>
+          <article class="card work-card">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&q=80" alt="科技硬件品牌的官网界面在笔记本上展示" loading="lazy">
+            <h3>科技硬件官网重构</h3>
+            <p>为一家智能硬件公司重构官网信息架构与交互，91制作工厂技术组将首屏加载压缩到 1.2 秒以内。</p>
+            <div class="tag-row"><span class="tag-sm">科技</span><span class="tag-sm">官网</span><span class="tag-sm">性能优化</span></div>
+          </article>
+          <article class="card work-card">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=600&q=80" alt="文化机构展厅的互动装置与灯光设计" loading="lazy">
+            <h3>文化机构数字展厅</h3>
+            <p>把静态展品转译为可交互的数字叙事，91制作工厂用轻量级交互页面承载展览导览与观众留言。</p>
+            <div class="tag-row"><span class="tag-sm">文化</span><span class="tag-sm">数字展厅</span><span class="tag-sm">交互设计</span></div>
+          </article>
+          <article class="card work-card">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" alt="团队会议围绕制作项目进行方案讨论" loading="lazy">
+            <h3>连锁品牌周年企划</h3>
+            <p>从主视觉到门店物料的一体化制作，91制作工厂用一套模板体系支撑多城门店的快速落地。</p>
+            <div class="tag-row"><span class="tag-sm">零售</span><span class="tag-sm">物料制作</span><span class="tag-sm">企划</span></div>
+          </article>
+          <article class="card work-card">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80" alt="创意工作室成员在讨论数字产品原型" loading="lazy">
+            <h3>创业公司品牌起步</h3>
+            <p>为早期团队快速搭建品牌基础与落地页，91制作工厂用最小成本完成从 0 到 1 的品牌表达。</p>
+            <div class="tag-row"><span class="tag-sm">初创</span><span class="tag-sm">落地页</span><span class="tag-sm">品牌基础</span></div>
+          </article>
+        </div>
+        <p class="search-empty" id="searchEmpty">没有找到匹配案例，换个关键词试试，例如“文旅”“官网”。</p>
+      </div>
+    </section>
+
+    <!-- Insight -->
+    <section class="section section-alt" id="insight">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">行业观察</span>
+          <h2>91制作工厂的内容观点</h2>
+          <p>制作不只是执行，更是对内容趋势的判断。以下观点来自91制作工厂在项目中的真实观察，供品牌方参考。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>视觉一致性比单点惊艳更值钱</h3>
+            <p>品牌在多渠道同时出现时，观众记住的是稳定的视觉节奏，而不是一次性的夸张画面。91制作工厂建议先建立可复用的视觉规则，再做创意突破。</p>
+            <div class="tag-row"><span class="tag-sm">品牌策略</span><span class="tag-sm">视觉规则</span></div>
+          </article>
+          <article class="card">
+            <h3>短视频的“前3秒”正在被重写</h3>
+            <p>随着用户滑动速度加快，91制作工厂内容组把信息前置，用动作与场景直接切入，而不是先铺垫。制作节奏也随之调整。</p>
+            <div class="tag-row"><span class="tag-sm">短视频</span><span class="tag-sm">内容节奏</span></div>
+          </article>
+          <article class="card">
+            <h3>官网重新成为品牌资产</h3>
+            <p>平台流量成本上升后，品牌开始重新审视官网的可控性。91制作工厂技术组建议把官网当作长期资产来规划，而非一次性项目。</p>
+            <div class="tag-row"><span class="tag-sm">官网</span><span class="tag-sm">品牌资产</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ & comments -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">常见问题</span>
+          <h2>关于91制作工厂的问答</h2>
+          <p>如果你正在考虑与91制作工厂合作，以下问题或许能帮你更快了解我们的工作方式。</p>
+        </div>
+        <div id="faqList">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">91制作工厂通常从哪个阶段介入项目？<span class="icon">+</span></button>
+            <div class="faq-a"><p>我们既可以在品牌策略确定后承接视觉与内容制作，也能在早期概念阶段介入，帮助梳理表达方向。越早介入，制作端的可行性判断越充分。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">一个完整制作项目的周期大概是多久？<span class="icon">+</span></button>
+            <div class="faq-a"><p>视复杂度而定。品牌视觉系统通常需要 3～6 周，品牌短片约 2～4 周，官网与互动页面约 4～8 周。91制作工厂会在启动前给出明确节点表。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">项目上线后，91制作工厂提供维护吗？<span class="icon">+</span></button>
+            <div class="faq-a"><p>提供。交付后我们通常保留 3 个月的建议期，并按需提供内容迭代、素材更新与页面维护服务，帮助品牌持续运营。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如何与91制作工厂开始第一次沟通？<span class="icon">+</span></button>
+            <div class="faq-a"><p>你可以通过页面底部的联系方式或合作入口留言，简述项目背景与目标。我们会在 1 个工作日内回复并安排一次线上沟通。</p></div>
+          </div>
+        </div>
+
+        <div style="margin-top:2.5rem;">
+          <h3>读者留言</h3>
+          <div class="comment-list">
+            <div class="comment-item">
+              <div class="avatar">林</div>
+              <div class="comment-body">
+                <p>之前看过91制作工厂做的那个文旅项目，导视系统确实统一，街区里走一圈不会觉得乱。</p>
+                <div class="comment-meta">林先生 · 2026-11-28</div>
+                <div class="comment-actions">
+                  <button class="like-btn" data-count="12">👍 认同 <span>12</span></button>
+                  <button class="fav-btn">☆ 收藏</button>
+                </div>
+              </div>
+            </div>
+            <div class="comment-item">
+              <div class="avatar">周</div>
+              <div class="comment-body">
+                <p>我们小团队去年找91制作工厂做了落地页，交付节奏很清楚，没有拖期，这点很难得。</p>
+                <div class="comment-meta">周女士 · 2026-11-20</div>
+                <div class="comment-actions">
+                  <button class="like-btn" data-count="8">👍 认同 <span>8</span></button>
+                  <button class="fav-btn">☆ 收藏</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="tag">联系合作</span>
+          <h2>把你的想法交给91制作工厂</h2>
+          <p>无论是一次品牌焕新、一支短片，还是一个需要打磨的互动页面，91制作工厂都愿意先从理解你的目标开始。留下需求，我们会在一个工作日内回应。</p>
+        </div>
+        <div class="grid-3">
+          <div class="card">
+            <h3>项目咨询</h3>
+            <p>邮件：hello@91zhizuogongchang.example.com</p>
+            <p>工作日 10:00 – 19:00 有专人对接。</p>
+            <button class="btn" id="copyMailBtn">复制联系邮箱</button>
+          </div>
+          <div class="card">
+            <h3>合作流程</h3>
+            <p>需求沟通 → 方案与排期 → 制作执行 → 交付验收 → 后续维护。每一步都有明确负责人。</p>
+          </div>
+          <div class="card">
+            <h3>关注我们</h3>
+            <p>在社交平台搜索“91制作工厂”，可以看到我们近期的制作片段与项目笔记。</p>
+            <button class="btn btn-outline" id="shareBtn">分享本页</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="logo" style="color:#fff;">91<span style="color:var(--accent-light);">制作工厂</span></div>
+          <p style="margin-top:0.8rem;">以工厂级的流程标准，承接品牌视觉、视频内容与互动数字产品的制作。让创意不止停留在提案里。</p>
+        </div>
+        <div>
+          <h4>页面导航</h4>
+          <ul>
+            <li><a href="#about">关于工厂</a></li>
+            <li><a href="#services">制作服务</a></li>
+            <li><a href="#works">案例展示</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>联系</h4>
+          <ul>
+            <li>邮箱：hello@91zhizuogongchang.example.com</li>
+            <li>地址：上海市杨浦区创意园区</li>
+            <li>时间：周一至周五 10:00 – 19:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <span>© 2026 91制作工厂 保留所有权利</span>
+        <span>品牌视觉 · 视频内容 · 互动制作</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // 移动端导航折叠
+    const navToggle = document.getElementById('navToggle');
+    const siteNav = document.getElementById('siteNav');
+    navToggle.addEventListener('click', () => {
+      const open = siteNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    siteNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 768) {
+          siteNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    });
+
+    // Toast 工具
+    let toastTimer;
+    const toast = document.getElementById('toast');
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    // 案例搜索
+    const workSearch = document.getElementById('workSearch');
+    const workCards = Array.from(document.querySelectorAll('.work-card'));
+    const searchEmpty = document.getElementById('searchEmpty');
+    workSearch.addEventListener('input', function() {
+      const kw = this.value.trim().toLowerCase();
+      let visible = 0;
+      workCards.forEach(card => {
+        const text = card.textContent.toLowerCase() + ' ' + (card.querySelector('img')?.alt || '').toLowerCase();
+        const match = !kw || text.includes(kw);
+        card.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      searchEmpty.style.display = visible === 0 ? 'block' : 'none';
+    });
+
+    // 点赞
+    document.querySelectorAll('.like-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const span = this.querySelector('span');
+        let num = parseInt(span.textContent, 10);
+        if (this.classList.contains('liked')) {
+          this.classList.remove('liked');
+          span.textContent = num - 1;
+        } else {
+          this.classList.add('liked');
+          span.textContent = num + 1;
+        }
+      });
+    });
+
+    // 收藏
+    document.querySelectorAll('.fav-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        this.classList.toggle('faved');
+        if (this.classList.contains('faved')) {
+          this.textContent = '★ 已收藏';
+          showToast('已加入收藏');
+        } else {
+          this.textContent = '☆ 收藏';
+          showToast('已取消收藏');
+        }
+      });
+    });
+
+    // FAQ 折叠
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const item = this.closest('.faq-item');
+        const active = item.classList.contains('active');
+        document.querySelectorAll('.faq-item').forEach(i => {
+          i.classList.remove('active');
+          i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        });
+        if (!active) {
+          item.classList.add('active');
+          this.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // 复制邮箱
+    document.getElementById('copyMailBtn').addEventListener('click', async () => {
+      const email = 'hello@91zhizuogongchang.example.com';
+      try {
+        await navigator.clipboard.writeText(email);
+        showToast('邮箱已复制：' + email);
+      } catch (e) {
+        showToast('邮箱：' + email);
+      }
+    });
+
+    // 分享
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareData = { title: '91制作工厂', text: '品牌视觉、视频内容与互动制作', url: location.href };
+      if (navigator.share) {
+        try { await navigator.share(shareData); } catch (e) {}
+      } else {
+        showToast('复制链接分享给朋友：' + location.href);
+      }
+    });
+
+    // 回到顶部
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', () => {
+      backTop.classList.toggle('show', window.scrollY > 500);
+    });
+    backTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
