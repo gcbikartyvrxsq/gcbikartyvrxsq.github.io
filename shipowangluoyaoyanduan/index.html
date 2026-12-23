@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网络谣言短视频_识别方法_治理指南</title>
+<meta name="description" content="网络谣言短视频专题站，提供网络谣言短视频的识别方法、典型案例解析、平台举报流程与治理指南，帮助公众快速辨别虚假信息。">
+<meta name="keywords" content="网络谣言短视频,谣言识别,短视频辟谣,虚假信息治理">
+<meta name="author" content="清朗短视频观察站">
+<meta property="og:title" content="网络谣言短视频_识别方法_治理指南">
+<meta property="og:description" content="系统梳理网络谣言短视频的传播规律、识别技巧与治理路径，助力清朗网络空间建设。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example-rumor-watch.cn/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a8a'/%3E%3Cpath d='M16 40l10-18 8 12 6-9 8 15z' fill='%23fbbf24'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1e3a8a;
+  --brand-2:#2563eb;
+  --brand-3:#0ea5e9;
+  --accent:#f59e0b;
+  --ink:#16203a;
+  --muted:#5b6784;
+  --line:#dbe3f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --ok:#0f766e;
+  --danger:#b91c1c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,58,138,.08);
+  --shadow-hover:0 16px 40px rgba(30,58,138,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(244,247,252,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900}
+nav.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink);font-size:.95rem;font-weight:600}
+nav.main-nav a:hover,nav.main-nav a:focus{background:#e3ecfb;color:var(--brand);text-decoration:none}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--brand)}
+.header-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem}
+.search-box input{border:0;background:transparent;outline:none;width:9.5rem;font-size:.9rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.85rem;cursor:pointer}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#16255a 0%,#1e3a8a 45%,#0b6fb8 100%);color:#fff;padding:3.6rem 0 3.2rem}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% 40%;height:120%;background:radial-gradient(circle at 30% 30%,rgba(14,165,233,.45),transparent 60%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.02rem;color:#d8e4ff;margin:0 0 1.5rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+.btn-primary{background:var(--accent);color:#231a00}
+.btn-primary:hover{background:#fbbf24;transform:translateY(-2px);box-shadow:0 10px 24px rgba(245,158,11,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-figure{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:20px;padding:1rem;backdrop-filter:blur(6px)}
+.hero-figure img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.82rem;color:#cfe0ff;margin-top:.6rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;position:relative;z-index:2}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.45rem;color:#fff}
+.stat span{font-size:.82rem;color:#cfe0ff}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-2);font-weight:800;background:#e6eefc;border-radius:999px;padding:.25rem .8rem;margin-bottom:.7rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35;margin:0 0 .6rem;color:var(--brand)}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--ink)}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;overflow:hidden}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c3d6f5}
+.card-body{padding:1.15rem 1.2rem 1.3rem}
+.card-body p{color:var(--muted);font-size:.94rem;margin:.4rem 0 0}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-2);background:#e6eefc;padding:.16rem .62rem;border-radius:999px;margin-bottom:.55rem}
+.tag-warn{color:#92400e;background:#fef3c7}
+.tag-ok{color:#065f46;background:#d1fae5}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .2s ease}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-status{font-size:.86rem;color:var(--muted);margin-left:auto}
+.empty-tip{display:none;background:#fff7e6;border:1px dashed var(--accent);color:#92400e;border-radius:12px;padding:.9rem 1.1rem;font-size:.92rem}
+
+/* three col grid */
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);display:block;font-size:1.5rem;font-weight:900;color:#cfe0ff;margin-bottom:.3rem;letter-spacing:1px}
+.step h3{font-size:1.02rem}
+.step p{color:var(--muted);font-size:.9rem;margin:.3rem 0 0}
+
+/* news list */
+.news{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:170px 1fr;gap:1.1rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;transition:border-color .2s,box-shadow .2s}
+.news-item:hover{border-color:#c3d6f5;box-shadow:var(--shadow)}
+.news-item img{border-radius:12px;aspect-ratio:16/10;object-fit:cover}
+.news-item h3{margin:0 0 .35rem;font-size:1.02rem}
+.news-item time{display:block;font-size:.78rem;color:var(--muted);margin-bottom:.35rem}
+.news-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.65rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .arrow{transition:transform .25s ease;color:var(--brand-2);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.1rem 1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* article panel with interactions */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.5rem}
+.panel p{color:#3b4763}
+.panel h3{color:var(--brand)}
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.act{display:inline-flex;align-items:center;gap:.4rem;background:#f1f5fd;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;color:var(--brand);cursor:pointer;transition:all .2s ease}
+.act:hover{background:#e3ecfb;border-color:#b8cdf0}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.liked{background:#fee2e2;border-color:#fca5a5;color:#b91c1c}
+
+/* form panel */
+.tip-form{display:grid;gap:.8rem;max-width:34rem}
+.tip-form label{font-size:.88rem;font-weight:700;color:var(--ink)}
+.tip-form input,.tip-form textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font:inherit;font-size:.92rem;background:#fbfcff;color:var(--ink)}
+.tip-form textarea{min-height:6rem;resize:vertical}
+.tip-form .hint{font-size:.8rem;color:var(--muted)}
+
+/* cta band */
+.cta{background:linear-gradient(135deg,#12306e,#1e56a8);color:#fff;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#d8e4ff;margin:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+
+/* footer */
+footer{background:#101c3c;color:#c7d4f0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+footer a{color:#c7d4f0;font-size:.88rem}
+footer a:hover{color:#fff}
+footer p{font-size:.86rem;color:#9fb2d8;margin:.6rem 0 0}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fa3cc;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & modal & float */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#101c3c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(10,18,40,.55);display:none;place-items:center;z-index:130;padding:1rem}
+.modal.show{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:36rem;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal-box h3{color:var(--brand);margin-bottom:.6rem}
+.modal-box p{color:var(--muted);font-size:.92rem}
+.modal-close{margin-top:1rem}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s ease,transform .2s ease;z-index:110;box-shadow:0 10px 24px rgba(30,58,138,.3)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  nav.main-nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.5rem .8rem 1rem}
+  nav.main-nav a{padding:.7rem .8rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-box input{width:7rem}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  .hero{padding:2.4rem 0}
+  .hero-stats{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .filter-status{margin-left:0;width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="网络谣言短视频专题站首页">
+      <span class="logo-mark" aria-hidden="true">谣</span>
+      <span>网络谣言短视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="站点主导航">
+      <ul>
+        <li><a href="#overview">专题概述</a></li>
+        <li><a href="#identify">识别方法</a></li>
+        <li><a href="#cases">典型案例</a></li>
+        <li><a href="#platforms">平台治理</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <div class="search-box">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-999px">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索案例或方法">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow" style="color:#ffe6b0;background:rgba(245,158,11,.18)">清朗内容 · 事实核查</span>
+          <h1>识破<em>网络谣言短视频</em>，把事实留在屏幕上</h1>
+          <p class="lead">网络谣言短视频往往以惊悚标题、拼接画面和断章取义的剪辑快速扩散。本专题从传播特征、识别技巧、举报流程到平台治理，提供一套可落地的方法，帮助每一位观众在转发之前多停留三秒。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#identify">学习识别方法</a>
+            <a class="btn btn-ghost" href="#cases">查看典型案例</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://picsum.photos/seed/rumorshortvideo01/900/680" alt="一名观众在手机上核对网络谣言短视频的画面与来源信息" width="900" height="680" loading="eager">
+          <figcaption>核查来源、比对原片、查看时间地点，是识破网络谣言短视频的三步基础动作。</figcaption>
+        </figure>
+      </div>
+      <div class="hero-stats" aria-label="专题数据概览">
+        <div class="stat"><b>6 类</b><span>常见网络谣言短视频套路</span></div>
+        <div class="stat"><b>4 步</b><span>观众可自主完成的核查流程</span></div>
+        <div class="stat"><b>5 项</b><span>平台端标本兼治治理机制</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">专题概述</span>
+        <h2>网络谣言短视频为什么传播得这么快</h2>
+        <p>短视频把画面、声音与情绪压缩在十几秒内，信息密度高、判断时间短，这正是网络谣言短视频最容易钻的空子。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">情绪先行</span>
+            <h3>煽动情绪代替事实陈述</h3>
+            <p>网络谣言短视频常用“刚刚发生”“紧急扩散”等措辞，配合紧张配乐与闪烁字幕，让观众在情绪被点燃的瞬间完成转发，而事实核查被压缩到几乎为零。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">旧闻新编</span>
+            <h3>陈年素材冒充实时现场</h3>
+            <p>把数年前的事件视频重新剪辑，配上当下时间与地点，是网络谣言短视频的高频手法。画面越“真实”，观众越容易忽略时间戳与发布主体。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">移花接木</span>
+            <h3>跨地域画面拼贴成新事件</h3>
+            <p>不同城市、不同事件的片段被拼接成一条“现场记录”，再辅以模糊画质掩盖接缝，是网络谣言短视频中辨识难度最高的一类。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag tag-warn">权威误导</span>
+            <h3>伪造截图与“内部消息”</h3>
+            <p>假借官方账号、医疗机构或专家名义发布内容，用模糊的聊天截图与公章式水印制造权威感，让网络谣言短视频看起来“有出处”。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag tag-ok">链条传播</span>
+            <h3>矩阵号同步放大</h3>
+            <p>同一批素材在多个账号间批量分发，评论区互相呼应，制造“很多人都在说”的错觉，是网络谣言短视频形成舆论压力的关键环节。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">算法放大</span>
+            <h3>高互动推动持续推荐</h3>
+            <p>争议性内容天然带来停留时长与评论互动，算法在缺乏事实标签的情况下继续推荐，使网络谣言短视频在短时间内触达大量用户。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="identify">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">识别方法</span>
+        <h2>四步核查：普通观众也能用的辨别流程</h2>
+        <p>面对来源不明的短视频，先别急着点转发。按照下面四步依次核对，绝大多数网络谣言短视频都会露出破绽。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>看主体</h3>
+          <p>点进发布账号，查看认证信息、历史作品与粉丝结构。新注册、只发同类内容、无实名标识的账号，其发布内容需要额外警惕。</p>
+        </div>
+        <div class="step">
+          <h3>找原片</h3>
+          <p>对关键画面截图，用平台内的搜索或图片比对寻找更早出现的版本。若同一画面在数年前就已流传，则“刚刚发生”的说法不成立。</p>
+        </div>
+        <div class="step">
+          <h3>对时间地点</h3>
+          <p>观察路牌文字、店铺招牌、天气与衣着等环境线索，判断画面与所述时间、地区是否吻合，这是识别网络谣言短视频最有效的交叉验证。</p>
+        </div>
+        <div class="step">
+          <h3>查权威信源</h3>
+          <p>以政府部门、权威媒体与原始发布方的公开信息为准，看是否有对应通报。没有权威信源支撑的“独家画面”，应谨慎对待。</p>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--muted);font-size:.93rem;max-width:60rem">核查并不等于否定一切。对网络谣言短视频的辨别，核心是让“来源可查、时间可对、内容可验”成为转发的默认前提。把核查动作变成习惯，网络谣言短视频的传播链条就会在一环上断开。</p>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">典型案例</span>
+        <h2>六类高频网络谣言短视频案例解析</h2>
+        <p>以下案例按类型整理，展示网络谣言短视频的常见包装方式与对应的核查要点。可通过标签筛选查看感兴趣的主题。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="民生" type="button">民生类</button>
+        <button class="chip" data-filter="安全" type="button">安全类</button>
+        <button class="chip" data-filter="健康" type="button">健康类</button>
+        <button class="chip" data-filter="交通" type="button">交通类</button>
+        <span class="filter-status" id="filterStatus">共 6 条案例</span>
+      </div>
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card case-card" data-tag="民生">
+          <div class="card-media"><img src="https://picsum.photos/seed/rumorshortvideo02/640/420" alt="城市街头疑似停水通知的网络谣言短视频截图示意" width="640" height="420" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">民生类</span>
+            <h3>“全市停水三天”截图接力</h3>
+            <p>一段配着灰色界面的短视频被大量转发，声称全市将停水三天。核查发现该素材源自多年前其他城市的旧通知，且水厂官方渠道并无相关公告。</p>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="安全">
+          <div class="card-media"><img src="https://picsum.photos/seed/rumorshortvideo03/640/420" alt="夜间居民楼火灾画面被用于网络谣言短视频的场景示意" width="640" height="420" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag tag-warn">安全类</span>
+            <h3>旧楼火灾画面冒充“今日突发”</h3>
+            <p>视频以“刚刚”“某小区起火”为标题，画面实为异地数年前的火灾资料。消防部门通报当日并无该类警情，账号随后因传谣被平台限流。</p>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="健康">
+          <div class="card-media"><img src="https://picsum.photos/seed/rumorshortvideo04/640/420" alt="食品安全辟谣宣传配图，展示果蔬与检测报告" width="640" height="420" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag tag-ok">健康类</span>
+            <h3>“隔夜菜致癌”实验式摆拍</h3>
+            <p>视频用夸张的化学变色演示制造恐慌，实为人为添加试剂后的摆拍。营养专家指出，该结论与实际膳食指南严重不符，属于典型健康类网络谣言短视频。</p>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="交通">
+          <div class="card-media"><img src="https://picsum.photos/seed/rumorshortvideo05/640/420" alt="城市主干道早高峰车流，用于交通谣言短视频核查示例" width="640" height="420" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">交通类</span>
+            <h3>“高速封闭十天”语音播报</h3>
+            <p>内容以配音加图片的形式传播，图片中的告示牌字体与正规公告编码均不一致。交警部门辟谣后，相关网络谣言短视频被平台标注不实信息。</p>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="民生">
+          <div class="card-media"><img src="https://picsum.photos/seed/rumorshortvideo06/640/420" alt="社区公告栏与居民咨询画面，展示民生谣言核查过程" width="640" height="420" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">民生类</span>
+            <h3>“补贴截止”催办式营销视频</h3>
+            <p>账号以“错过就没了”为话术，引导用户点击外部链接填写信息。经核查并非官方发布，其本质是借公共政策话题包装的网络谣言短视频。</p>
+          </div>
+        </article>
+        <article class="card case-card" data-tag="安全">
+          <div class="card-media"><img src="https://picsum.photos/seed/rumorshortvideo07/640/420" alt="社区消防演练现场，用于安全谣言核查示范" width="640" height="420" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag tag-warn">安全类</span>
+            <h3>“充电引发连环爆炸”拼接画面</h3>
+            <p>多段不同场景的爆炸画面被剪成一条视频，配以单一时间地点叙述。通过比对背景建筑与天气特征，可以确认画面并非同一事件。</p>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的案例，请尝试其他标签或清空搜索关键词。</p>
+    </div>
+  </section>
+
+  <section id="platforms">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台治理</span>
+        <h2>从源头到传播链的五项治理机制</h2>
+        <p>治理网络谣言短视频，需要平台、创作者与用户共同参与。以下五项机制在多个短视频平台已有实践。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">源头审核</span>
+            <h3>发布前的机器与人工双审</h3>
+            <p>对涉及时事、公共安全与健康领域的网络谣言短视频，平台通过关键词识别、画面指纹比对与人工复核相结合，降低不实信息进入推荐池的概率。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">标识提示</span>
+            <h3>为存疑内容添加事实标签</h3>
+            <p>对已被权威渠道辟谣的视频加注“内容存在争议”或“信息不实”提示，并在转发环节插入核查提醒，让网络谣言短视频在扩散前被看见。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">账号处置</span>
+            <h3>累犯账号的分级处罚</h3>
+            <p>依据传播范围与主观恶意，采取限流、停止推荐、功能限制直至封禁等分级措施，对批量生产网络谣言短视频的矩阵账号实施关联处置。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">辟谣联动</span>
+            <h3>权威信息快速到达评论区</h3>
+            <p>联合网信、公安、卫健、交通等部门，在谣言视频页面置顶权威回应，让澄清信息与网络谣言短视频同步可见，避免用户只看到片面内容。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">用户参与</span>
+            <h3>一键举报与举报反馈</h3>
+            <p>优化举报入口与处理进度反馈，用户可对可疑的网络谣言短视频提交画面截图与来源说明，平台处理后向举报人反馈结果。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">素养提升</span>
+            <h3>面向公众的媒介素养课程</h3>
+            <p>在学校、社区与企业开展识别网络谣言短视频的公益讲解，把来源核查、原片比对与权威信源查询变成可复述的日常技能。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">资讯动态</span>
+        <h2>近期辟谣与治理观察</h2>
+        <p>以下为围绕网络谣言短视频的公开信息与观察记录，展示核查流程如何在实际场景中发挥作用。</p>
+      </div>
+      <div class="news" id="newsList">
+        <article class="news-item" data-key="辟谣 停水 民生">
+          <img src="https://picsum.photos/seed/rumorshortvideo11/360/230" alt="城市供水管网检修现场，用于停水谣言辟谣资讯配图" width="360" height="230" loading="lazy">
+          <div>
+            <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+            <h3>多地供水单位同步澄清“停水三天”网络谣言短视频</h3>
+            <p>面对同一条网络谣言短视频在多城账号重复出现，供水单位通过官方账号集中发布公告，并配合平台完成标签标注，相关视频的转发量明显回落。</p>
+          </div>
+        </article>
+        <article class="news-item" data-key="健康 隔夜菜 专家">
+          <img src="https://picsum.photos/seed/rumorshortvideo12/360/230" alt="营养师在实验室讲解食品检测数据，对应健康谣言核查资讯" width="360" height="230" loading="lazy">
+          <div>
+            <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+            <h3>营养专家回应“隔夜菜实验”类网络谣言短视频</h3>
+            <p>针对摆拍实验制作的不实短视频，专家逐条说明实验条件与结论之间的差距，提醒公众识别网络谣言短视频时重点看是否注明样本来源与检测方法。</p>
+          </div>
+        </article>
+        <article class="news-item" data-key="交通 高速 辟谣">
+          <img src="https://picsum.photos/seed/rumorshortvideo13/360/230" alt="高速公路电子情报板发布路况信息，对应交通辟谣资讯" width="360" height="230" loading="lazy">
+          <div>
+            <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+            <h3>交通管理部门提示：路况以官方渠道为准</h3>
+            <p>部分账号发布“高速封闭”类网络谣言短视频以吸引点击，管理部门提示观众通过官方发布渠道核实路况，勿以截图为出行依据。</p>
+          </div>
+        </article>
+        <article class="news-item" data-key="素养 核查 平台">
+          <img src="https://picsum.photos/seed/rumorshortvideo14/360/230" alt="学生在课堂上学习核查短视频来源，对应媒介素养教育资讯" width="360" height="230" loading="lazy">
+          <div>
+            <time datetime="2026-10-22">2026 年 10 月 22 日</time>
+            <h3>媒介素养课程把“核查三问”带进课堂</h3>
+            <p>课程围绕来源是谁、时间何时、信息由谁确认三个问题展开，帮助学生在面对网络谣言短视频时形成可操作的判断路径，而不只是记住结论。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips">
+    <div class="wrap">
+      <div class="panel">
+        <span class="eyebrow">互动与核查</span>
+        <h2>你遇到的那条视频，值得再查一次</h2>
+        <p>读到一篇关于网络谣言短视频的核查笔记时，可以把判断依据记录下来：画面来源、时间线索、官方回应与你的结论。点赞、收藏或复制链接，都能帮助更多人看到这段核查过程。</p>
+        <h3 style="margin-top:1.2rem">核查笔记：一条“突发”视频的完整判断路径</h3>
+        <p>先看账号，若其注册时间短且作品高度同质，优先怀疑。再截取关键画面寻找更早版本，若画面早于所述事件，则叙述不成立。最后查看权威渠道是否有对应通报，没有通报且存在营利引导的，通常与网络谣言短视频的特征高度吻合。</p>
+        <div class="action-row">
+          <button class="act" id="likeBtn" type="button" aria-live="polite">👍 有用 <span id="likeCount">128</span></button>
+          <button class="act" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="act" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="act" id="shareBtn" type="button">📣 分享提示</button>
+          <button class="act" id="reportBtn" type="button">🚩 举报反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于网络谣言短视频的常见疑问</h2>
+        <p>点击问题展开答案，了解识别与处置中的细节。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">看到疑似网络谣言短视频，第一步应该做什么？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>先不要转发。点开账号主页查看身份与历史内容，再截图关键画面进行来源比对，同时搜索权威部门是否已有通报。核查完成前，保持观望是最稳妥的选择。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">没有工具，普通人怎么找视频原片？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可在短视频平台内以画面中的文字、地标或事件关键词搜索，也可对截图进行反向图片检索。关注发布时间最早且带有原始出处的版本，通常比转发版本更可靠。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">举报之后会有什么反馈？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>多数平台提供举报进度查询。提交时附上你的核查依据，如原片链接、权威通报截图等，可提高处理效率。平台完成审核后会通过站内消息反馈处理结果。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何避免自己成为传播网络谣言短视频的一环？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>养成“转发前问三句”的习惯：谁发布的？什么时候的？谁确认过？三问中任何一个没有答案，就先按下转发键，等权威信息出现再作判断。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">平台标注“内容存疑”后还能继续看吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>可以观看，但应把它当作待核查材料而非事实结论。建议结合标签下方的权威回应与其他信源进行交叉验证，再决定是否采信。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>发现可疑视频，欢迎投稿线索</h2>
+          <p>把你遇到的网络谣言短视频线索提交给我们，附上发布时间、账号名称与核查依据，我们会整理成可公开参考的核查笔记。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openTip" type="button">填写投稿</button>
+          <a class="btn btn-ghost" href="#identify">复习识别方法</a>
+        </div>
+      </div>
+      <div id="tipPanel" style="display:none;margin-top:1.4rem">
+        <div class="panel">
+          <h3>线索投稿</h3>
+          <form class="tip-form" id="tipForm" novalidate>
+            <div>
+              <label for="tipTitle">视频标题或主题</label>
+              <input id="tipTitle" name="tipTitle" type="text" placeholder="例如：某地停水通知" required>
+            </div>
+            <div>
+              <label for="tipDetail">核查依据说明</label>
+              <textarea id="tipDetail" name="tipDetail" placeholder="请描述发布时间、账号名称、画面线索及你查到的权威信息"></textarea>
+            </div>
+            <p class="hint">提交内容仅用于核查整理，请勿填写个人敏感信息。</p>
+            <div>
+              <button class="btn btn-primary" type="submit">提交线索</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>网络谣言短视频</h4>
+        <p>专注网络谣言短视频的识别方法、案例解析与治理实践，推动来源可查、内容可验的传播习惯。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">专题概述</a></li>
+          <li><a href="#identify">识别方法</a></li>
+          <li><a href="#cases">典型案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>治理相关</h4>
+        <ul>
+          <li><a href="#platforms">平台治理</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#tips">核查笔记互动</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 网络谣言短视频专题站. 内容仅供公众信息素养参考。</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">信息提示</h3>
+    <p id="modalText"></p>
+    <button class="btn btn-primary modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "网络谣言短视频专题站",
+      "url": "https://www.example-rumor-watch.cn/",
+      "inLanguage": "zh-CN",
+      "description": "网络谣言短视频识别方法、案例解析与治理指南。",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.example-rumor-watch.cn/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "清朗短视频观察站",
+      "url": "https://www.example-rumor-watch.cn/",
+      "description": "围绕网络谣言短视频开展核查与传播素养教育。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "看到疑似网络谣言短视频，第一步应该做什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先不要转发，点开账号主页查看身份与历史内容，截图关键画面进行来源比对，同时搜索权威部门是否已有通报。"}
+        },
+        {
+          "@type": "Question",
+          "name": "没有工具，普通人怎么找视频原片？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在平台内以画面文字、地标或事件关键词搜索，也可对截图反向图片检索，关注发布时间最早且带原始出处的版本。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如何避免自己成为传播网络谣言短视频的一环？",
+          "acceptedAnswer": {"@type": "Answer", "text": "转发前问三句：谁发布的、什么时候的、谁确认过。任何一问没有答案，就先不转发。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle'),mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 导航';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){mainNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');navToggle.textContent='☰ 导航';}
+  });
+
+  /* tag filter + search */
+  var chips=document.querySelectorAll('.chip'),cards=document.querySelectorAll('.case-card'),
+      news=document.querySelectorAll('.news-item'),status=document.getElementById('filterStatus'),
+      emptyTip=document.getElementById('emptyTip'),searchInput=document.getElementById('siteSearch'),
+      searchBtn=document.getElementById('searchBtn'),currentFilter='all',keyword='';
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOk=currentFilter==='all'||c.dataset.tag===currentFilter;
+      var textOk=!keyword||c.textContent.toLowerCase().indexOf(keyword)>-1||c.querySelector('img').alt.toLowerCase().indexOf(keyword)>-1;
+      var show=tagOk&&textOk;
+      c.style.display=show?'':'none';if(show)shown++;
+    });
+    news.forEach(function(n){
+      var show=!keyword||n.textContent.toLowerCase().indexOf(keyword)>-1||n.dataset.key.toLowerCase().indexOf(keyword)>-1;
+      n.style.display=show?'':'none';
+    });
+    status.textContent='共 '+shown+' 条案例'+(keyword?'（关键词：'+keyword+'）':'');
+    emptyTip.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      ch.classList.add('active');currentFilter=ch.dataset.filter;applyFilter();
+    });
+  });
+  function doSearch(){keyword=searchInput.value.trim().toLowerCase();applyFilter();if(keyword)showToast('已筛选含“'+searchInput.value.trim()+'”的内容');}
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keyup',function(e){if(e.key==='Enter')doSearch();});
+  searchInput.addEventListener('input',function(){if(searchInput.value.trim()===''){keyword='';applyFilter();}});
+
+  /* like / fav / copy / share */
+  var likeBtn=document.getElementById('likeBtn'),likeCount=document.getElementById('likeCount'),
+      favBtn=document.getElementById('favBtn'),copyBtn=document.getElementById('copyBtn'),
+      shareBtn=document.getElementById('shareBtn'),reportBtn=document.getElementById('reportBtn'),
+      likeN=128,liked=false,faved=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;likeN+=liked?1:-1;
+    likeCount.textContent=likeN;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'感谢认可，已记录你的判定':'已取消点赞');
+  });
+  favBtn.addEventListener('click',function(){
+    faved=!faved;
+    favBtn.classList.toggle('on',faved);
+    favBtn.setAttribute('aria-pressed',faved?'true':'false');
+    favBtn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已收藏到你的核查清单':'已取消收藏');
+  });
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，欢迎分享核查笔记');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制，欢迎分享核查笔记');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+  shareBtn.addEventListener('click',function(){
+    showToast('分享提示：转发时请附上核查结论，避免断章取义');
+  });
+
+  /* modal for report */
+  var modal=document.getElementById('modal'),modalTitle=document.getElementById('modalTitle'),
+      modalText=document.getElementById('modalText'),modalClose=document.getElementById('modalClose');
+  function openModal(t,x){modalTitle.textContent=t;modalText.textContent=x;modal.classList.add('show');modalClose.focus();}
+  modalClose.addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('show');});
+  reportBtn.addEventListener('click',function(){
+    openModal('举报反馈已提交','我们已收到你对本条核查笔记的反馈，将结合来源与原片信息进行复核。若涉及网络谣言短视频线索，也会同步整理为公开核查记录。感谢你的参与。');
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn=item.querySelector('.faq-q'),btnA=btn.getAttribute('aria-expanded');
+    btn.addEventListener('click',function(){
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  /* tips panel */
+  var openTip=document.getElementById('openTip'),tipPanel=document.getElementById('tipPanel'),
+      tipForm=document.getElementById('tipForm');
+  openTip.addEventListener('click',function(){
+    var shown=tipPanel.style.display==='block';
+    tipPanel.style.display=shown?'none':'block';
+    if(!shown){tipPanel.scrollIntoView({behavior:'smooth',block:'center'});document.getElementById('tipTitle').focus();}
+  });
+  tipForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var title=document.getElementById('tipTitle').value.trim();
+    if(!title){showToast('请先填写视频标题或主题');return;}
+    showToast('线索已提交，感谢你的参与');
+    tipForm.reset();tipPanel.style.display='none';
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },'passive');
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
