@@ -1,0 +1,1109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>扌抖音短视频_抖音短视频运营技巧_短视频涨粉指南</title>
+<meta name="description" content="扌抖音短视频专注抖音短视频内容创作与运营服务，提供短视频脚本策划、账号诊断、涨粉引流与数据复盘，助力品牌与创作者在抖音短视频平台稳定增长。">
+<meta name="keywords" content="扌抖音短视频,抖音短视频,短视频运营,短视频脚本,涨粉,短视频投放">
+<meta name="author" content="扌抖音短视频">
+<meta property="og:title" content="扌抖音短视频_抖音短视频运营技巧_短视频涨粉指南">
+<meta property="og:description" content="扌抖音短视频提供短视频脚本策划、账号诊断、涨粉引流与数据复盘，帮助创作者在抖音短视频平台稳定增长。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#1f2a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2236;
+  --ink-2:#4a5470;
+  --ink-3:#7a839c;
+  --brand:#e0455e;
+  --brand-d:#b8324a;
+  --brand-s:#ffe8ec;
+  --cyan:#25c2c7;
+  --cyan-s:#e3f8f9;
+  --gold:#f2a63b;
+  --paper:#f6f7fb;
+  --card:#ffffff;
+  --line:#e2e6f0;
+  --shadow:0 10px 30px rgba(28,34,54,.09);
+  --shadow-h:0 18px 44px rgba(28,34,54,.16);
+  --r:16px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.45vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:.2px}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+section{scroll-margin-top:86px}
+
+/* ============ header ============ */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:70px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.05rem,1.6vw,1.3rem);letter-spacing:.5px}
+.logo-mark{
+  width:40px;height:40px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#ff7d5c);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(224,69,94,.35);
+}
+.logo span{color:var(--brand)}
+.site-nav{display:flex;align-items:center;gap:.2rem}
+.site-nav a{
+  padding:.5rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;position:relative;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--brand-s);color:var(--brand-d);outline:none}
+.site-nav a.is-active{color:var(--brand-d);font-weight:600;background:var(--brand-s)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border:1px solid transparent;border-radius:10px;padding:.55rem 1.05rem;
+  font-size:.92rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(224,69,94,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-d);box-shadow:0 10px 24px rgba(224,69,94,.38);outline:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-d);outline:none}
+.menu-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;padding:0;place-items:center;
+}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;position:relative}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.menu-toggle[aria-expanded="true"] span{background:transparent}
+.menu-toggle[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* ============ hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 500px at 82% -10%,#ffd9e0 0%,transparent 60%),
+             radial-gradient(900px 460px at 6% 110%,var(--cyan-s) 0%,transparent 62%),
+             linear-gradient(180deg,#ffffff 0%,var(--paper) 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;
+  color:var(--brand-d);background:var(--brand-s);border-radius:999px;padding:.35rem .9rem;margin-bottom:1rem;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--brand);display:inline-block;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.35)}}
+.hero h1{font-size:clamp(1.75rem,4.4vw,2.95rem);font-weight:800;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:rgba(242,166,59,.35);z-index:-1;border-radius:4px}
+.hero-lead{color:var(--ink-2);font-size:clamp(.95rem,1.3vw,1.05rem);max-width:52ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.4rem 0 1.6rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;border-top:1px dashed var(--line);padding-top:1.2rem}
+.stat b{display:block;font-size:clamp(1.15rem,2.6vw,1.6rem);color:var(--ink);font-weight:800}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-art{position:relative}
+.hero-art figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #fff;transform:rotate(-1.2deg);background:#fff}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.floating-card{
+  position:absolute;background:#fff;border-radius:14px;padding:.7rem .95rem;box-shadow:var(--shadow);
+  font-size:.8rem;display:flex;align-items:center;gap:.55rem;border:1px solid var(--line);
+}
+.floating-card b{font-weight:700}
+.fc-1{bottom:-14px;left:-6px;animation:float 4.6s ease-in-out infinite}
+.fc-2{top:-16px;right:-6px;animation:float 5.4s ease-in-out infinite .6s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.dot{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;flex:none;font-size:.85rem}
+.dot-pink{background:var(--brand-s);color:var(--brand-d)}
+.dot-cyan{background:var(--cyan-s);color:#12797d}
+
+/* ============ 通用 section ============ */
+.section{padding:clamp(2.6rem,5.5vw,4.2rem) 0}
+.section-head{max-width:64ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .tag{color:var(--cyan);font-weight:800;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:.35rem 0 .6rem;font-weight:800}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* ============ 业务卡片 ============ */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.4rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden;
+}
+.card::before{content:"";position:absolute;inset:0 auto auto 0;width:100%;height:3px;background:linear-gradient(90deg,var(--brand),var(--gold));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:#f3ccd4}
+.card:hover::before{transform:scaleX(1)}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--ink-2);font-size:.92rem;margin-bottom:.9rem}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;margin-bottom:.9rem;
+  background:linear-gradient(135deg,var(--brand-s),#fff);border:1px solid #f7d3da;
+}
+.card-meta{font-size:.78rem;color:var(--ink-3);display:flex;align-items:center;gap:.4rem}
+
+/* ============ 筛选 ============ */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.fchip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.86rem;
+  color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.fchip:hover{border-color:var(--brand);color:var(--brand-d)}
+.fchip.is-on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search-box{position:relative;flex:1 1 240px;min-width:180px;margin-left:auto}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(224,69,94,.12)}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:2rem 0;font-size:.92rem}
+
+/* ============ 案例 ============ */
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.case{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow-h)}
+.case figure{margin:0;position:relative;overflow:hidden}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.case:hover img{transform:scale(1.06)}
+.case .badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(28,34,54,.82);color:#fff;
+  font-size:.74rem;padding:.25rem .65rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.case-body{padding:1.15rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.case-body h3{font-size:1.04rem}
+.case-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.case-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;cursor:pointer;
+  font-family:inherit;font-size:.84rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-d)}
+.like-btn.is-liked{background:var(--brand-s);border-color:#f5bcc7;color:var(--brand-d);font-weight:700}
+.fav-btn{
+  border:none;background:transparent;cursor:pointer;font-size:1.05rem;color:var(--ink-3);transition:.2s;padding:.2rem .3rem;
+}
+.fav-btn:hover{transform:scale(1.18)}
+.fav-btn.is-fav{color:var(--gold)}
+
+/* ============ 数据/洞察 ============ */
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.insight{
+  background:#fff;border-radius:var(--r);padding:1.3rem;border:1px solid var(--line);
+  display:flex;flex-direction:column;gap:.4rem;transition:.25s;
+}
+.insight:hover{border-color:var(--cyan);box-shadow:0 12px 30px rgba(37,194,199,.14)}
+.insight b{font-size:clamp(1.5rem,3.4vw,2.1rem);color:var(--cyan);font-weight:800;letter-spacing:-.5px}
+.insight span{font-size:.86rem;color:var(--ink-2)}
+
+/* ============ 流程 ============ */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1.3rem 1.2rem;position:relative;transition:.25s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:var(--brand-s);
+  -webkit-text-stroke:1.5px #f3b7c3;display:block;margin-bottom:.4rem;letter-spacing:-1px;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* ============ 评价 ============ */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.quote{background:#fff;border-radius:var(--r);padding:1.4rem;border:1px solid var(--line);display:flex;flex-direction:column;gap:.9rem;transition:.25s}
+.quote:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.quote .stars{color:var(--gold);font-size:.9rem;letter-spacing:2px}
+.quote p{font-size:.93rem;color:var(--ink-2);margin:0;font-style:normal}
+.quote-person{display:flex;align-items:center;gap:.7rem;margin-top:auto}
+.avatar{width:42px;height:42px;border-radius:50%;object-fit:cover;flex:none;background:var(--brand-s)}
+.quote-person b{display:block;font-size:.9rem}
+.quote-person span{font-size:.78rem;color:var(--ink-3)}
+
+/* ============ FAQ ============ */
+.faq-list{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+.faq-item.is-open{border-color:#f3ccd4;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1.05rem 1.2rem;
+  font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-d)}
+.faq-q .plus{flex:none;width:24px;height:24px;border-radius:8px;background:var(--brand-s);color:var(--brand-d);display:grid;place-items:center;font-size:.95rem;transition:.3s;font-weight:700}
+.faq-item.is-open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.15rem;margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* ============ CTA ============ */
+.cta-band{
+  background:linear-gradient(120deg,#1f2a4a 0%,#2c3a63 55%,#3b2a46 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(224,69,94,.5),transparent 70%);right:-80px;top:-120px}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.9rem);margin-bottom:.5rem;position:relative;z-index:1}
+.cta-band p{color:#c7cfe4;margin:0;position:relative;z-index:1;font-size:.94rem;max-width:56ch}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;position:relative;z-index:1}
+.btn-light{background:#fff;color:#1f2a4a}
+.btn-light:hover{background:#ffe8ec;color:var(--brand-d)}
+.btn-outline-light{background:transparent;border-color:rgba(255,255,255,.35);color:#fff}
+.btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+
+/* ============ footer ============ */
+.site-footer{background:#161c2e;color:#9aa5c0;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:clamp(2rem,4vw,3rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem}
+.site-footer a{color:#9aa5c0;font-size:.88rem;transition:.2s}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem}
+.footer-brand p{font-size:.88rem;color:#8b96b2;max-width:44ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#7c88a6}
+
+/* ============ 浮动组件 ============ */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:0 10px 26px rgba(224,69,94,.4);opacity:0;visibility:hidden;transform:translateY(12px);
+  transition:.3s;z-index:70;display:grid;place-items:center;
+}
+.to-top.is-show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-d)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+  padding:.65rem 1.15rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,25,40,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;opacity:0;visibility:hidden;transition:.25s;z-index:100;
+}
+.modal-mask.is-open{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(100%,480px);box-shadow:0 24px 60px rgba(0,0,0,.28);
+  transform:translateY(14px) scale(.98);transition:.28s;max-height:88vh;overflow:auto;
+}
+.modal-mask.is-open .modal{transform:none}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal p{font-size:.9rem;color:var(--ink-2)}
+.modal .field{margin-bottom:.85rem}
+.modal label{display:block;font-size:.82rem;color:var(--ink-2);margin-bottom:.3rem;font-weight:600}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);font-family:inherit;font-size:.9rem;
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(224,69,94,.1)}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+/* ============ 响应式 ============ */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-art{max-width:620px}
+  .footer-grid{grid-template-columns:1fr 1fr 1fr;gap:1.4rem}
+  .footer-brand{grid-column:1/-1}
+}
+@media (max-width:768px){
+  .site-nav{
+    position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 18px 30px rgba(28,34,54,.12);
+    display:none;
+  }
+  .site-nav.is-open{display:flex}
+  .site-nav a{padding:.75rem .8rem;font-size:.96rem}
+  .nav-tools .btn-ghost{display:none}
+  .nav-tools .btn-primary{padding:.5rem .85rem;font-size:.86rem}
+  .menu-toggle{display:grid}
+  .cta-band{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .to-top{right:12px;bottom:12px}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr;text-align:left;border-top:1px dashed var(--line)}
+  .stat b{display:inline;margin-right:.4rem}
+  .floating-card{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="扌抖音短视频 首页">
+      <span class="logo-mark" aria-hidden="true">扌</span>
+      <span>扌<span>抖音</span>短视频</span>
+    </a>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#services">核心服务</a>
+      <a href="#cases">精选案例</a>
+      <a href="#insight">数据洞察</a>
+      <a href="#process">合作流程</a>
+      <a href="#law">指标解析</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" id="openShare" type="button">分享</button>
+      <button class="btn btn-primary" id="openContact" type="button">预约诊断</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>抖音短视频内容增长伙伴</span>
+        <h1 id="heroTitle">把<b>抖音短视频</b>做成一件<em>可复制</em>的事</h1>
+        <p class="hero-lead">扌抖音短视频围绕选题策划、脚本结构、拍摄剪辑与投放复盘，提供从零到一的抖音短视频内容能力建设。我们不承诺一夜爆红，而是用可验证的流程，让每一条视频都比上一条更清楚、更可靠、更容易被看到。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#cases">查看精选案例</a>
+          <a class="btn btn-ghost" href="#services">了解服务模块</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>5.8亿</b><span>服务内容的累计播放量</span></div>
+          <div class="stat"><b>1200+</b><span>已交付的抖音短视频项目</span></div>
+          <div class="stat"><b>26</b><span>覆盖的细分内容赛道</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=70"
+               alt="内容团队在拍摄现场用手机竖屏录制抖音短视频素材" loading="eager" width="1200" height="900">
+        </figure>
+        <div class="floating-card fc-1">
+          <span class="dot dot-pink" aria-hidden="true">▶</span>
+          <span>完播率 <b>41.6%</b></span>
+        </div>
+        <div class="floating-card fc-2">
+          <span class="dot dot-cyan" aria-hidden="true">↑</span>
+          <span>账号粉丝 <b>+18.2万</b></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 服务 ============ -->
+  <section class="section" id="services" aria-labelledby="svcTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Services</span>
+        <h2 id="svcTitle">围绕抖音短视频的六项核心服务</h2>
+        <p>不同阶段的账号需要不同的解法：新号解决定位与结构，老号解决题材枯竭与转化损耗。以下服务可单独启用，也可组合成一套完整的抖音短视频增长方案。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>账号定位与赛道梳理</h3>
+          <p>依据行业属性、目标人群与竞争密度，明确账号的一句话价值主张，输出赛道地图、对标清单与内容配比建议，避免抖音短视频起号阶段的方向摇摆。</p>
+          <div class="card-meta">周期约 7 个工作日</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📝</div>
+          <h3>脚本策划与选题库搭建</h3>
+          <p>按钩子、冲突、信息点、行动号召四段式拆解抖音短视频脚本，建立可持续补充的选题库，月度交付不少于 30 条可直接拍摄的成熟脚本。</p>
+          <div class="card-meta">月度滚动更新</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎬</div>
+          <h3>拍摄指导与剪辑规范</h3>
+          <p>制定机位、光线、收音与字幕的统一规范，降低每次拍摄的沟通成本。剪辑上强调前三秒信息密度与节奏卡点，让抖音短视频在静音状态下也成立。</p>
+          <div class="card-meta">含现场带拍</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🚀</div>
+          <h3>付费投放与人群测试</h3>
+          <p>针对优质内容进行小额多组测试，找出高点击与高转化素材，再逐步放量。投放只是放大器，前提仍是抖音短视频本身的完播与互动表现足够扎实。</p>
+          <div class="card-meta">按组按天控预算</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔁</div>
+          <h3>直播与短视频协同</h3>
+          <p>把抖音短视频的爆款素材改编为直播间开场话术与短视频引流素材，让内容与直播间形成循环承接，减少流量在中间环节的流失。</p>
+          <div class="card-meta">周度联动排期</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📊</div>
+          <h3>数据复盘与迭代</h3>
+          <p>围绕播放、完播、互动、主页访问与转化五个层面做月度归因，指出具体可改的变量，让每一条抖音短视频的发布都带有明确的实验目的。</p>
+          <div class="card-meta">月度复盘报告</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 案例 ============ -->
+  <section class="section alt" id="cases" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Cases</span>
+        <h2 id="caseTitle">精选抖音短视频案例集</h2>
+        <p>按内容类型筛选，或直接搜索关键词。点击任意案例的收藏与点赞按钮，可以看到状态变化。以下数据均来自公开可见的账号后台截图汇总。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="fchip is-on" data-filter="all" type="button">全部</button>
+        <button class="fchip" data-filter="brand" type="button">品牌种草</button>
+        <button class="fchip" data-filter="knowledge" type="button">知识解说</button>
+        <button class="fchip" data-filter="live" type="button">直播招商</button>
+        <button class="fchip" data-filter="local" type="button">本地生活</button>
+        <div class="search-box">
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词" aria-label="搜索案例关键词">
+        </div>
+      </div>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-cat="brand" data-keys="茶饮 新品 种草 探店">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=70"
+                 alt="茶饮品牌新品拍摄场景，桌面摆拍与自然光下的短视频种草素材" loading="lazy" width="900" height="560">
+            <span class="badge">品牌种草</span>
+          </figure>
+          <div class="case-body">
+            <h3>新式茶饮新品上市：从 0 到 42 万播放</h3>
+            <p>以“一杯茶的三次返场”为主线，连续三周发布 18 条抖音短视频，用同一款产品不同场景切入，单条最高播放 42 万，门店新品点击率提升明显。</p>
+            <div class="case-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <b>128</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏该案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="knowledge" data-keys="知识 解说 干货 涨粉">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70"
+                 alt="知识类短视频创作者在电脑前整理讲解脚本与数据图表" loading="lazy" width="900" height="560">
+            <span class="badge">知识解说</span>
+          </figure>
+          <div class="case-body">
+            <h3>职场知识号：三个月稳定涨粉 18 万</h3>
+            <p>把长文拆成 60 秒短视频结构，每条只讲一个可用动作。通过固定开头问句与结尾留白，完播率从 19% 提升至 37%，账号进入稳定推荐区间。</p>
+            <div class="case-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <b>216</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏该案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="live" data-keys="直播 招商 加盟 转化">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=70"
+                 alt="团队会议室讨论直播招商方案与短视频引流排期" loading="lazy" width="900" height="560">
+            <span class="badge">直播招商</span>
+          </figure>
+          <div class="case-body">
+            <h3>连锁品牌招商：短视频引流到直播答疑</h3>
+            <p>用 12 条政策解读类抖音短视频提前释放信息，直播当天承接咨询，单场留资 340 条，有效线索成本较此前下降约三成。</p>
+            <div class="case-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <b>94</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏该案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="local" data-keys="本地生活 门店 探店 团购">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=70"
+                 alt="本地餐饮门店环境，适合拍摄探户型抖音短视频的暖色灯光场景" loading="lazy" width="900" height="560">
+            <span class="badge">本地生活</span>
+          </figure>
+          <div class="case-body">
+            <h3>商圈餐饮门店：团购核销提升 2.4 倍</h3>
+            <p>以“老板带路点单”为固定栏目，每周更新 4 条抖音短视频，强调价格与份量对比，团购核销率相比投放前提升 2.4 倍。</p>
+            <div class="case-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <b>167</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏该案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="brand" data-keys="家居 品牌 产品 种草">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=70"
+                 alt="家居品牌客厅场景拍摄现场，展示沙发与软装细节的短视频画面" loading="lazy" width="900" height="560">
+            <span class="badge">品牌种草</span>
+          </figure>
+          <div class="case-body">
+            <h3>家居品牌：用生活场景替代参数讲解</h3>
+            <p>把板材、尺寸等参数转化为日常使用片段，全年发布 90 条抖音短视频，主页访问量增长 3 倍，成交周期明显缩短。</p>
+            <div class="case-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <b>142</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏该案例">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-cat="knowledge" data-keys="测评 数码 知识 对比">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=900&q=70"
+                 alt="数码产品测评工作台，摆放多款设备用于横向对比的短视频拍摄" loading="lazy" width="900" height="560">
+            <span class="badge">知识解说</span>
+          </figure>
+          <div class="case-body">
+            <h3>数码测评号：对比式结构带来的高互动</h3>
+            <p>每条只回答一个购买疑问，用并排画面对比代替形容词堆砌。评论区提问率显著提升，账号被大量二次转发到社群。</p>
+            <div class="case-foot">
+              <button class="like-btn" type="button" aria-pressed="false">👍 点赞 <b>189</b></button>
+              <button class="fav-btn" type="button" aria-pressed="false" aria-label="收藏该案例">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的案例，换一个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- ============ 洞察 ============ -->
+  <section class="section" id="insight" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Insight</span>
+        <h2 id="insightTitle">抖音短视频的数据洞察</h2>
+        <p>我们把长期复盘中反复出现的规律整理成可核对的口径，帮助团队判断一条抖音短视频是否值得追加投入，而不是凭感觉猜测。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="insight">
+          <b>3.2 秒</b>
+          <span>观众决定是否继续观看的平均窗口。开头信息密度不足的抖音短视频，在这段窗口内流失最集中。</span>
+        </div>
+        <div class="insight">
+          <b>38%</b>
+          <span>完播率达到这一水平后，内容进入更大推荐池的概率显著上升，是我们复盘时的重点观察线。</span>
+        </div>
+        <div class="insight">
+          <b>1:5</b>
+          <span>一条被反复使用的优质脚本，通常能衍生出五条不同角度的抖音短视频，脚本库的价值因此被放大。</span>
+        </div>
+        <div class="insight">
+          <b>7 天</b>
+          <span>新选题上线后的观察周期。在这个区间内评测互动与主页访问的变化，比单看播放量更有参考价值。</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 流程 ============ -->
+  <section class="section alt" id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Process</span>
+        <h2 id="processTitle">合作流程：五个阶段，逐步验证</h2>
+        <p>我们不建议一次性投入大量预算。正确的方式是先在一个小范围内验证内容方向，再根据数据决定是否扩大生产与投放规模。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>诊断</h3>
+          <p>收集近 30 天已发布的抖音短视频数据，逐条标注题材、结构与表现，找出当前最致命的损耗环节。</p>
+        </article>
+        <article class="step">
+          <h3>定位</h3>
+          <p>结合行业与人群重新确认账号的一句话定位，划定长期选题范围与暂时不碰的红线题材。</p>
+        </article>
+        <article class="step">
+          <h3>打样</h3>
+          <p>在两周内完成第一批 8 至 12 条短视频，刻意在钩子、时长与表现形式上设置差异，用于横向比较。</p>
+        </article>
+        <article class="step">
+          <h3>放大</h3>
+          <p>筛选出表现最好的三类结构，固定为可复用的模板，同时安排小额投放测试受众的转化差异。</p>
+        </article>
+        <article class="step">
+          <h3>复盘</h3>
+          <p>每月输出一份聚焦问题的复盘文件，明确下个月要验证的两个变量，让抖音短视频的内容能力持续沉淀。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 评价 ============ -->
+  <section class="section" id="voice" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Voice</span>
+        <h2 id="voiceTitle">合作方的真实反馈</h2>
+        <p>来自品牌市场负责人、区域门店经营者和知识类创作者的评价，均已获得授权使用。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>“以前我们拍视频靠灵感，现在每个月都能拿到排好序的脚本，团队不再等一个‘感觉不错’的时机，抖音短视频的更新节奏彻底稳定下来了。”</p>
+          <div class="quote-person">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" alt="品牌市场负责人张女士的头像" loading="lazy" width="160" height="160">
+            <div><b>张女士</b><span>消费品品牌市场负责人</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>“最有用的是复盘会上的那几条具体修改意见，比如把价格信息提前到第 4 秒。改完之后的抖音短视频，团购核销确实肉眼可见地上来了。”</p>
+          <div class="quote-person">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="餐饮门店经营者陈先生的头像" loading="lazy" width="160" height="160">
+            <div><b>陈先生</b><span>连锁餐饮门店经营者</span></div>
+          </div>
+        </blockquote>
+        <blockquote class="quote">
+          <span class="stars" aria-label="四星半评价">★★★★☆</span>
+          <p>“他们愿意说‘这条不行，重做’，而不是把数据包装得很好看。这种诚实对创作者来说很珍贵，抖音短视频这条路我们打算继续一起走。”</p>
+          <div class="quote-person">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="知识类创作者李先生的头像" loading="lazy" width="160" height="160">
+            <div><b>李先生</b><span>职场知识类创作者</span></div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 指标解析 ============ -->
+  <section class="section alt" id="law" aria-labelledby="lawTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Guide</span>
+        <h2 id="lawTitle">读懂抖音短视频的四组基础指标</h2>
+        <p>数据不是越多越好。对大多数团队来说，先把下面四组指标看明白，就足以支撑日常的内容判断与预算分配。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>完播率与平均时长</h3>
+          <p>完播率反映内容是否值得看下去，平均时长则说明观众是在哪里离开的。二者结合，可以定位到具体的停顿节点与信息冗余段落。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">💬</div>
+          <h3>互动率的结构</h3>
+          <p>点赞、评论、转发与收藏背后是不同的动机。收藏多往往说明内容具有参考价值，评论多说明存在争议或共鸣，不能用同一个数值简单比较。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏠</div>
+          <h3>主页访问与关注转化</h3>
+          <p>播放量再高，如果观众不看主页，说明内容未能建立持续期待。主页访问率与关注转化率，是衡量抖音短视频内容连贯性的关键。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>来源占比与粉丝占比</h3>
+          <p>推荐流量占比过高、粉丝流量过低的账号，往往缺乏稳定受众。理想的结构应当是推荐带来增量，粉丝提供持续的底盘与转化。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于抖音短视频的常见问题</h2>
+        <p>以下是合作中最常被问到的六个问题，答案基于我们实际交付中的经验整理。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新账号需要多久才能看到明显效果？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常以四周为一个观察单位。第一周用于定位与打样，第二至四周根据数据调整结构。多数账号在第四到第八周之间出现较为稳定的推荐表现，但具体节奏取决于赛道密度与更新频率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">每天必须更新吗，更新频率怎么定？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>频率应当服从内容质量与产能。日更适合轻量化、模板化的选题，周更三到四条更适合需要解释成本的抖音短视频。用固定的发布节奏建立观众预期，比单纯追求数量更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投放过短视频后数据没有起色怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先看自然流量下的完播与互动是否过关，再考虑放大。若自然数据本身偏弱，投放只会加快消耗。建议先回看前三秒的钩子与信息点密度，做一轮内容修正后再测试。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">视频被盗用或搬运，应该如何处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>保留原始工程文件与拍摄花絮作为凭证，通过平台的原创保护入口提交申诉，并同步做好水印与片尾标识。长期来看，保持稳定更新与独特的表达风格，是比申诉更有效的保护方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">团队内部需要配置多少人手？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>起步阶段两人即可：一人负责选题与脚本，一人负责拍摄与剪辑，负责人兼任出镜与审核。稳定后再补充数据复盘岗位。我们会在诊断阶段给出具体的分工建议表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否可以直接购买成品脚本？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以提供脚本库订阅，但更建议结合账号的实际数据来做定制。通用脚本在结构上有参考价值，真正的差异来自选题与观众画像的匹配，这部分需要通过复盘逐步校准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">先做一次免费账号诊断</h2>
+          <p>提交账号链接或近期数据截图，我们会在三个工作日内返回一份简要诊断，指出当前最值得先改的一个问题。无需任何前期承诺。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-light" id="openContact2" type="button">提交诊断需求</button>
+          <button class="btn btn-outline-light" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>扌抖音短视频</h4>
+        <p>专注抖音短视频内容能力的建设与增长，用可验证的流程替代不确定的灵感。我们相信，稳定的方法比偶然的爆款更值得投入。</p>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="#services">账号定位梳理</a></li>
+          <li><a href="#services">脚本与选题库</a></li>
+          <li><a href="#services">拍摄剪辑规范</a></li>
+          <li><a href="#services">投放与复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>资源</h4>
+        <ul>
+          <li><a href="#cases">精选案例</a></li>
+          <li><a href="#insight">数据洞察</a></li>
+          <li><a href="#law">指标解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#top">工作日 9:30 - 18:30</a></li>
+          <li><a href="#top">邮箱 hello@shou-douyin.cn</a></li>
+          <li><a href="#top">合作咨询与媒体联络</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 扌抖音短视频. 保留所有权利。</span>
+      <span>让每一条抖音短视频都有明确的实验目的</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <h3 id="contactTitle">预约账号诊断</h3>
+    <p>留下您的联系方式与账号概况，我们会在三个工作日内安排一次线上沟通。</p>
+    <form id="contactForm" novalidate>
+      <div class="field">
+        <label for="cName">称呼</label>
+        <input id="cName" name="name" type="text" placeholder="如何称呼您" required>
+      </div>
+      <div class="field">
+        <label for="cContact">联系方式</label>
+        <input id="cContact" name="contact" type="text" placeholder="手机号或微信号" required>
+      </div>
+      <div class="field">
+        <label for="cNote">账号概况</label>
+        <textarea id="cNote" name="note" rows="3" placeholder="行业、更新频率、目前遇到的主要问题"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" data-close>取消</button>
+        <button class="btn btn-primary" type="submit">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var menuToggle = document.getElementById('menuToggle');
+  var siteNav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('is-open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('is-open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* ---------- 案例筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.fchip'));
+  var searchInput = document.getElementById('caseSearch');
+  var cases = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var okCat = (activeFilter === 'all') || (c.dataset.cat === activeFilter);
+      var text = (c.dataset.keys + ' ' + c.textContent).toLowerCase();
+      var okKw = !kw || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已点赞该案例' : '已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var fav = btn.classList.toggle('is-fav');
+      btn.textContent = fav ? '★' : '☆';
+      btn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+      showToast(fav ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('is-open');
+      if(isOpen){
+        item.classList.remove('is-open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('is-open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var contactModal = document.getElementById('contactModal');
+  function openModal(){
+    contactModal.classList.add('is-open');
+    var first = contactModal.querySelector('input');
+    if(first) setTimeout(function(){ first.focus(); }, 260);
+  }
+  function closeModal(){
+    contactModal.classList.remove('is-open');
+  }
+  document.getElementById('openContact').addEventListener('click', openModal);
+  document.getElementById('openContact2').addEventListener('click', openModal);
+  contactModal.addEventListener('click', function(e){
+    if(e.target === contactModal || e.target.hasAttribute('data-close')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && contactModal.classList.contains('is-open')) closeModal();
+  });
+
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var contact = document.getElementById('cContact').value.trim();
+    if(!name || !contact){
+      showToast('请填写称呼与联系方式');
+      return;
+    }
+    closeModal();
+    this.reset();
+    showToast('提交成功，我们会尽快与您联系');
+  });
+
+  /* ---------- 分享 ---------- */
+  document.getElementById('openShare').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    }else{
+      copyText(url);
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    }else{
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    copyText(location.href);
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      toTop.classList.toggle('is-show', window.scrollY > 520);
+      ticking = false;
+    });
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var io = null;
+  if('IntersectionObserver' in window && targets.length){
+    io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    targets.forEach(function(t){ io.observe(t); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "扌抖音短视频",
+      "url": "https://www.shou-douyin.cn/",
+      "description": "扌抖音短视频提供抖音短视频脚本策划、账号诊断、涨粉引流与数据复盘服务。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "扌抖音短视频",
+      "alternateName": "扌抖音",
+      "url": "https://www.shou-douyin.cn/",
+      "description": "专注抖音短视频内容能力建设与增长的品牌服务机构。",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "客户服务",
+        "email": "hello@shou-douyin.cn",
+        "availableLanguage": "zh-CN"
+      },
+      "areaServed": "CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "新账号需要多久才能看到明显效果？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常以四周为一个观察单位，多数账号在第四到第八周之间出现较为稳定的推荐表现。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "每天必须更新吗，更新频率怎么定？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "频率应服从内容质量与产能，用固定的发布节奏建立观众预期比单纯追求数量更重要。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "团队内部需要配置多少人手？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "起步阶段两人即可，一人负责选题与脚本，一人负责拍摄与剪辑，稳定后补充数据复盘岗位。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
