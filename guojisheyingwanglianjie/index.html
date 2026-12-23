@@ -1,0 +1,1006 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国际摄影网官方网站_国际摄影资讯与作品展_全球摄影师影像平台</title>
+<meta name="description" content="国际摄影网官方网站，提供国际摄影资讯、摄影师作品展、影像赛事与器材解析，连接全球摄影人与影像机构，呈现专业原创的视觉表达。">
+<meta name="keywords" content="国际摄影网,国际摄影网官方网站,摄影资讯,影像平台,摄影师作品,国际摄影赛事,摄影器材">
+<meta name="author" content="国际摄影网">
+<link rel="canonical" href="https://www.internationalphotonet.com/">
+<meta property="og:title" content="国际摄影网官方网站">
+<meta property="og:description" content="国际摄影资讯、摄影师作品展与影像赛事，连接全球摄影人与影像机构。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国际摄影网",
+  "alternateName": "国际摄影网官方网站",
+  "url": "https://www.internationalphotonet.com/",
+  "description": "国际摄影网是面向全球摄影师与影像机构的综合性影像平台，提供国际摄影资讯、作品展示、赛事组织与器材评测。",
+  "foundingDate": "2012-05-18",
+  "sameAs": ["https://www.internationalphotonet.com/about"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "媒体与编辑",
+    "email": "editor@internationalphotonet.com",
+    "availableLanguage": ["zh-CN", "en"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "国际摄影网官方网站",
+  "url": "https://www.internationalphotonet.com/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.internationalphotonet.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12203a;
+  --ink-soft:#3d4a63;
+  --muted:#65748d;
+  --brand:#1557d6;
+  --brand-dark:#0d3a92;
+  --brand-lite:#e8effd;
+  --accent:#e8763a;
+  --accent-soft:#fdf0e7;
+  --line:#dbe3ef;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,32,58,.08);
+  --shadow-lg:0 22px 50px rgba(18,32,58,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em;}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);}
+h3{font-size:clamp(1.1rem,1.7vw,1.28rem);}
+p{margin:0 0 1em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem);}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.2rem;z-index:999;}
+.skip:focus{left:1rem;top:1rem;border-radius:8px;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:clamp(1.05rem,2vw,1.28rem);
+  color:var(--ink);
+  letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo:hover{color:var(--brand);}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4a86f7 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(21,87,214,.32);
+}
+.nav-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative;}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px;}
+.nav-toggle span::after{top:6px;}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-lite);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+.header-cta{
+  background:var(--accent);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-weight:700;font-size:.92rem;white-space:nowrap;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.header-cta:hover{background:#d4612a;color:#fff;transform:translateY(-1px);box-shadow:0 8px 20px rgba(232,118,58,.35);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0c1b34 0%,#12305e 45%,#1a4b95 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(232,118,58,.35),transparent 45%),
+    radial-gradient(circle at 10% 90%,rgba(74,134,247,.35),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);
+  align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero-copy .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;color:#ffd7be;
+  border:1px solid rgba(255,255,255,.35);border-radius:999px;
+  padding:.3rem .9rem;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);
+  line-height:1.2;margin-bottom:.8rem;
+  text-shadow:0 2px 18px rgba(0,0,0,.24);
+}
+.hero-copy p{color:#d6e2f7;font-size:clamp(.98rem,1.5vw,1.1rem);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#d4612a;color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,118,58,.4);}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:.85rem .9rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:#fff;}
+.hero-stats span{font-size:.78rem;color:#c3d4f0;letter-spacing:.04em;}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.22);
+  transform:rotate(-1.2deg);
+  transition:transform .5s ease;
+}
+.hero-figure:hover{transform:rotate(0deg) scale(1.015);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- Section base ---------- */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:52rem;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);background:var(--brand-lite);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.8rem;
+}
+.section-head h2{margin-bottom:.5rem;}
+.section-head p{color:var(--muted);margin-bottom:0;}
+.alt{background:#fff;}
+
+/* ---------- Filters ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  padding:.5rem 1.05rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(21,87,214,.28);}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;
+  border:1px solid var(--line);border-radius:999px;background:#fff;
+  padding:.35rem .5rem .35rem 1rem;margin-left:auto;min-width:min(280px,100%);
+}
+.search-box input{
+  border:none;background:none;outline:none;font-size:.92rem;color:var(--ink);width:100%;
+  padding:.35rem 0;
+}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.85rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* ---------- News grid ---------- */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem);}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#bfd2f5;}
+.card-media{position:relative;overflow:hidden;background:#dfe7f4;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-badge{
+  position:absolute;left:.8rem;top:.8rem;
+  background:rgba(18,32,58,.82);color:#fff;font-size:.72rem;font-weight:700;
+  padding:.22rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.card-body h3{font-size:1.06rem;margin:0;}
+.card-body h3 a{color:var(--ink);}
+.card-body h3 a:hover{color:var(--brand);}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0;}
+.card-time{font-size:.78rem;color:#8a97ad;letter-spacing:.03em;}
+.card-foot{
+  display:flex;align-items:center;gap:.5rem;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;
+  font-size:.82rem;color:var(--muted);font-weight:600;
+  padding:.28rem .6rem;border-radius:8px;transition:all .2s;
+}
+.icon-btn:hover{background:var(--brand-lite);color:var(--brand-dark);}
+.icon-btn.liked{color:#d1472c;background:#fdece7;}
+.icon-btn.saved{color:var(--brand);background:var(--brand-lite);}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- About / split ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3.2rem);align-items:center;
+}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split-media img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem;}
+.check-list li{display:flex;gap:.7rem;font-size:.95rem;color:var(--ink-soft);}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+  background:var(--brand-lite);color:var(--brand);font-size:.78rem;font-weight:800;
+  display:grid;place-items:center;margin-top:.28rem;
+}
+
+/* ---------- Feature strip ---------- */
+.feature-strip{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:1rem;
+}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-4px);border-color:#bfd2f5;box-shadow:var(--shadow);}
+.feature-ico{
+  width:44px;height:44px;border-radius:12px;background:var(--accent-soft);
+  color:var(--accent);display:grid;place-items:center;font-size:1.15rem;font-weight:800;
+  margin-bottom:.8rem;
+}
+.feature h3{font-size:1.02rem;margin-bottom:.35rem;}
+.feature p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* ---------- Gallery ---------- */
+.gallery{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:1rem;
+}
+.gallery figure{
+  margin:0;position:relative;border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);background:#0f1e38;
+}
+.gallery img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .6s ease,filter .4s;}
+.gallery figure:hover img{transform:scale(1.07);filter:brightness(.82);}
+.gallery figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1rem .95rem;
+  background:linear-gradient(transparent,rgba(9,17,32,.9));
+  color:#fff;font-size:.88rem;
+}
+.gallery figcaption strong{display:block;font-size:1rem;margin-bottom:.18rem;}
+.gallery figcaption span{color:#c2d2ec;font-size:.78rem;}
+
+/* ---------- Events / timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1rem 1.15rem;display:grid;gap:.3rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.timeline li:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.timeline .t-date{
+  font-size:.8rem;font-weight:800;color:var(--accent);letter-spacing:.06em;
+}
+.timeline h3{font-size:1.02rem;margin:0;}
+.timeline p{font-size:.88rem;color:var(--muted);margin:0;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem;max-width:60rem;}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq-item:hover{border-color:#bfd2f5;}
+.faq-q{
+  width:100%;text-align:left;display:flex;justify-content:space-between;gap:1rem;
+  padding:1rem 1.15rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  align-items:center;
+}
+.faq-q::after{
+  content:"+";font-size:1.25rem;color:var(--brand);flex:0 0 auto;
+  transition:transform .25s ease;
+}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.15rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem;}
+.faq-a p{font-size:.9rem;color:var(--muted);margin:0;}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#0d3a92,#1557d6 55%,#2f76e8);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;
+  border-radius:50%;background:rgba(232,118,58,.35);filter:blur(10px);
+}
+.cta-band h2{color:#fff;position:relative;z-index:1;}
+.cta-band p{color:#d3e0f8;position:relative;z-index:1;margin-bottom:0;}
+.cta-form{position:relative;z-index:1;display:flex;flex-direction:column;gap:.6rem;}
+.cta-form input{
+  border:none;border-radius:10px;padding:.8rem 1rem;font-size:.92rem;
+  background:rgba(255,255,255,.95);color:var(--ink);
+}
+.cta-form button{
+  background:var(--accent);color:#fff;border-radius:10px;padding:.8rem 1rem;
+  font-weight:800;transition:background .2s,transform .2s;
+}
+.cta-form button:hover{background:#d4612a;transform:translateY(-2px);}
+.form-msg{font-size:.82rem;color:#ffd7be;min-height:1.2em;}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0e1a30;color:#b9c7de;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:0;}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+  padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.75rem;letter-spacing:.06em;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer a{color:#a8b9d4;font-size:.88rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.86rem;color:#93a4c0;}
+.footer-logo{color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:.6rem;display:block;}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+  padding-top:1.2rem;font-size:.8rem;color:#7f90ad;
+}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);
+  z-index:200;transition:transform .35s cubic-bezier(.2,.8,.3,1),opacity .3s;
+  opacity:0;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1;}
+
+/* ---------- Back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(21,87,214,.4);z-index:150;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  font-size:1.05rem;font-weight:800;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:clamp(2rem,5vw,3rem) 0;}
+  .hero-figure{transform:none;order:-1;}
+  .split{grid-template-columns:1fr;}
+  .split-media{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem;}
+  .main-nav a{padding:.72rem .8rem;}
+  .header-cta{display:none;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .filter-bar{gap:.5rem;}
+  .gallery{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem;}
+}
+@media (max-width:480px){
+  body{font-size:.96rem;}
+  .hero-stats{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .card-foot{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="国际摄影网官方网站首页">
+      <span class="logo-mark" aria-hidden="true">IPN</span>
+      国际摄影网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#news" class="active">影像资讯</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#platform">平台特色</a></li>
+        <li><a href="#gallery">作品展厅</a></li>
+        <li><a href="#events">赛事日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">投稿入口</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">International Photo Network</span>
+        <h1>国际摄影网：连接全球摄影人的影像平台</h1>
+        <p>国际摄影网官方网站汇聚国际摄影资讯、摄影师专题、世界影像赛事与器材深度解析，为专业摄影师、影像机构与摄影爱好者提供可信赖的创作参考与展示窗口。我们用克制而清晰的编辑标准，记录正在发生的视觉语言变迁。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览作品展厅</a>
+          <a class="btn btn-ghost" href="#news">阅读最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>覆盖国家与地区</span></div>
+          <div><strong>32,600+</strong><span>入驻摄影师</span></div>
+          <div><strong>4,850</strong><span>年度影像作品</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1200&q=80" alt="摄影师在户外手持相机进行纪实拍摄，天空呈冷暖对比" width="1200" height="900" loading="eager" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">影像资讯</span>
+        <h2>国际摄影资讯与深度观察</h2>
+        <p>从国际摄影展览到影像技术演进，国际摄影网的编辑部每日筛选值得关注的行业动态，并以可核查的细节呈现背后的创作逻辑。可按主题筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="展览" aria-pressed="false">展览</button>
+        <button class="chip" data-filter="赛事" aria-pressed="false">赛事</button>
+        <button class="chip" data-filter="器材" aria-pressed="false">器材</button>
+        <button class="chip" data-filter="技术" aria-pressed="false">技术</button>
+        <div class="search-box">
+          <label class="sr-only" for="newsSearch" style="position:absolute;left:-9999px;">搜索资讯</label>
+          <input type="search" id="newsSearch" placeholder="搜索资讯关键词…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="newsGrid">
+        <article class="card" data-cat="展览">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="夜间山峦与星空构成的风光摄影作品在国际影展中展出" width="900" height="562" loading="lazy" decoding="async">
+            <span class="card-badge">展览</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">年度国际影像双年展公布策展主题</a></h3>
+            <p>策展团队以“光的重量”为核心命题，聚焦自然光与人工照明在当代摄影中的表达差异。</p>
+            <span class="card-time">2026-12-01</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞本文">♥ <span class="like-num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏本文">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="赛事">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=80" alt="摄影师在城市街头抓拍行人剪影的纪实摄影画面" width="900" height="562" loading="lazy" decoding="async">
+            <span class="card-badge">赛事</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">全球青年纪实摄影奖开放投稿通道</a></h3>
+            <p>面向三十岁以下创作者，鼓励以长期项目方式记录城市变迁与社区生活。</p>
+            <span class="card-time">2026-11-28</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞本文">♥ <span class="like-num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏本文">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="器材">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="摆放在木桌上的微单相机与多支定焦镜头" width="900" height="562" loading="lazy" decoding="async">
+            <span class="card-badge">器材</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">中画幅镜头群更新：轻量化成为新方向</a></h3>
+            <p>多家厂商在新一代定焦设计中压缩体积，同时保留高解析力，户外纪实拍摄门槛进一步降低。</p>
+            <span class="card-time">2026-11-25</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞本文">♥ <span class="like-num">204</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏本文">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技术">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=80" alt="海边长曝光拍摄形成的丝滑海面与礁石纹理" width="900" height="562" loading="lazy" decoding="async">
+            <span class="card-badge">技术</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">长时间曝光在海景摄影中的实用参数</a></h3>
+            <p>结合不同光比场景，解析中灰减光镜档位选择与噪点控制的常见误区。</p>
+            <span class="card-time">2026-11-21</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞本文">♥ <span class="like-num">153</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏本文">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="展览">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=900&q=80" alt="美术馆展厅内悬挂的黑白肖像摄影作品与观展人群" width="900" height="562" loading="lazy" decoding="async">
+            <span class="card-badge">展览</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">黑白肖像专题展巡展至亚洲三城</a></h3>
+            <p>展览以银盐工艺为核心线索，呈现四十年间肖像摄影的风格流变与冲印技术传承。</p>
+            <span class="card-time">2026-11-18</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞本文">♥ <span class="like-num">87</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏本文">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="技术">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?auto=format&fit=crop&w=900&q=80" alt="摄影师在暗房中对照片进行调色与后期处理" width="900" height="562" loading="lazy" decoding="async">
+            <span class="card-badge">技术</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#news">色彩管理：从拍摄到输出的完整链路</a></h3>
+            <p>校准显示器、嵌入色彩描述文件、选择输出纸张，三个环节共同决定最终呈现。</p>
+            <span class="card-time">2026-11-14</span>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞本文">♥ <span class="like-num">141</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏本文">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有匹配的资讯，请尝试更换关键词或分类。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="about">
+    <div class="wrap split">
+      <div>
+        <div class="section-head" style="margin-bottom:1rem;">
+          <span class="kicker">关于我们</span>
+          <h2>国际摄影网是谁</h2>
+        </div>
+        <p>国际摄影网官方网站成立于2012年，是一家以影像内容为核心的综合性平台。我们与遍布全球的摄影师、画廊、摄影节组委会及器材厂商建立长期协作，持续输出具有现场感的资讯、可复用的技术方法与有审美判断的作品推荐。</p>
+        <p>平台坚持三条编辑原则：其一，信息可溯源，重要数据与事件均标注来源与时间；其二，语言克制准确，避免夸张修辞影响判断；其三，尊重创作者，所有展出作品均取得作者授权并保留完整署名信息。</p>
+        <ul class="check-list">
+          <li>每日更新的国际摄影资讯与展览动态</li>
+          <li>签约摄影师专题报道与长期项目追踪</li>
+          <li>面向创作者的投稿、策展与评审支持</li>
+          <li>器材实测与拍摄技术专题的深度解析</li>
+          <li>与海外影像机构联合举办线上线下活动</li>
+        </ul>
+      </div>
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1000&q=80" alt="摄影编辑团队在明亮办公室内讨论作品选片方案" width="1000" height="800" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="platform">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">平台特色</span>
+        <h2>为什么摄影师选择国际摄影网</h2>
+        <p>我们相信优质影像内容需要稳定的展示环境与专业的传播路径。平台在内容生产、作品承接与社群连接三个层面提供完整支持，让创作被更多人看见。</p>
+      </div>
+      <div class="feature-strip">
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">◉</div>
+          <h3>专业编辑审核</h3>
+          <p>每篇稿件由具备影像背景的编辑复核，兼顾事实准确与阅读节奏，避免低质信息干扰。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">◎</div>
+          <h3>高清作品展示</h3>
+          <p>支持长边两千像素以上的原图呈现，保留细节层次，适合展览级作品的线上发布。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">◇</div>
+          <h3>全球赛事对接</h3>
+          <p>汇集各国摄影奖项的征稿节点与评审偏好，帮助创作者规划全年投稿节奏。</p>
+        </div>
+        <div class="feature">
+          <div class="feature-ico" aria-hidden="true">▣</div>
+          <h3>跨语种传播</h3>
+          <p>重点专题提供中英双语版本，方便国内摄影师走向国际，也便于海外作品被中文读者理解。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">作品展厅</span>
+        <h2>摄影师作品展厅</h2>
+        <p>以下作品来自国际摄影网签约摄影师与年度评选入选作者，涵盖自然、人文、城市与建筑等题材。每位摄影师都在长期实践中形成了稳定的视觉语言。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="晨雾笼罩的山林风光摄影作品，色调偏冷灰绿" width="800" height="1067" loading="lazy" decoding="async">
+          <figcaption><strong>雾中林线</strong><span>自然纪实 · 林澈</span></figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=80" alt="室内自然光下的青年肖像摄影，人物侧脸凝视窗外" width="800" height="1067" loading="lazy" decoding="async">
+          <figcaption><strong>窗边肖像</strong><span>人物专题 · 沈行舟</span></figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="夜晚城市天际线与河道倒影构成的建筑摄影" width="800" height="1067" loading="lazy" decoding="async">
+          <figcaption><strong>河口夜色</strong><span>城市建筑 · 顾言之</span></figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1504197847043-088b6d9047d1?auto=format&fit=crop&w=800&q=80" alt="街头摄影师在人群中保持低角度取景的纪实画面" width="800" height="1067" loading="lazy" decoding="async">
+          <figcaption><strong>街角三十天</strong><span>街头纪实 · 李亦然</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">赛事日程</span>
+        <h2>国际摄影赛事与活动日程</h2>
+        <p>以下为国际摄影网跟踪整理的近期重要影像活动。日程信息随主办方公告动态更新，建议创作者合理安排拍摄与整理周期。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <span class="t-date">2026 / 12 / 18</span>
+          <h3>全球纪实影像征集截止</h3>
+          <p>面向长期项目，要求提交不少于二十张的完整叙事组照，并附创作说明。</p>
+        </li>
+        <li>
+          <span class="t-date">2027 / 01 / 09</span>
+          <h3>冰雪与极地摄影工作坊</h3>
+          <p>由国际摄影网组织，邀请极地题材摄影师带队，覆盖设备防护与低温电池管理。</p>
+        </li>
+        <li>
+          <span class="t-date">2027 / 02 / 21</span>
+          <h3>自然影像年度评审公布</h3>
+          <p>评审团由生态学者与影像编辑共同组成，强调图像信息准确与拍摄伦理。</p>
+        </li>
+        <li>
+          <span class="t-date">2027 / 03 / 15</span>
+          <h3>国际摄影网春季线上影展</h3>
+          <p>入选作品将在平台展厅长期呈现，并提供双语图文专题报道。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于国际摄影网的常见疑问</h2>
+        <p>点击问题可展开查看解答。若仍有疑问，欢迎通过页面底部的联系方式与编辑部取得联系。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何在国际摄影网发布自己的作品？</button>
+          <div class="faq-a"><p>访问页面底部的投稿入口，填写作品名称、拍摄器材、创作时间与版权声明，并上传符合技术要求的成组图片。编辑部会在五个工作日内完成初审，通过后将以专题形式发布并通知作者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">国际摄影网的作品版权归谁所有？</button>
+          <div class="faq-a"><p>作品著作权始终归创作者本人所有。平台仅在作者授权范围内进行展示与传播，不将图片用于商业买卖，也不会在未获许可的情况下修改画面内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">平台是否提供器材评测服务？</button>
+          <div class="faq-a"><p>我们的器材评测栏目以实拍样本与参数对照为主，避免以单一指标下结论。评测内容会标注测试条件、环境与所用镜头，方便读者自行复核。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与国际摄影网组织的线下活动？</button>
+          <div class="faq-a"><p>活动信息会在赛事日程中提前公布，报名者需填写基础资料与拍摄经历。部分工作坊设有名额限制，将按报名顺序与合作机构推荐名单共同确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入国际摄影网创作者社区</h2>
+          <p>订阅每周影像通讯，获取国际摄影资讯、赛事节点提醒与作品征集信息。我们只发送与影像创作直接相关的内容，可随时退订。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">电子邮箱</label>
+          <input type="email" id="subEmail" placeholder="请输入您的电子邮箱" required>
+          <button type="submit">立即订阅</button>
+          <span class="form-msg" id="formMsg" role="status"></span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">国际摄影网</span>
+        <p>国际摄影网官方网站，专注国际摄影资讯、摄影师作品与全球影像赛事，为创作者提供稳定、专业、可检索的展示空间。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#news">影像资讯</a></li>
+          <li><a href="#gallery">作品展厅</a></li>
+          <li><a href="#events">赛事日程</a></li>
+          <li><a href="#platform">平台特色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">投稿与订阅</a></li>
+          <li><a href="#top">返回首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:editor@internationalphotonet.com">editor@internationalphotonet.com</a></li>
+          <li><span style="font-size:.88rem;color:#a8b9d4;">内容合作与合作咨询</span></li>
+          <li><span style="font-size:.88rem;color:#a8b9d4;">工作日 09:30 — 18:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国际摄影网官方网站 保留所有权利</span>
+      <span>影像版权归原作者所有 · 内容转载请注明来源</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var doc = document;
+
+  /* 移动端导航折叠 */
+  var navToggle = doc.getElementById('navToggle');
+  var mainNav = doc.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      doc.querySelectorAll('.main-nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = doc.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 资讯筛选 */
+  var chips = doc.querySelectorAll('.chip');
+  var cards = doc.querySelectorAll('#newsGrid .card');
+  var emptyTip = doc.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var qOk = (currentQuery === '') || text.indexOf(currentQuery) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchInput = doc.getElementById('newsSearch');
+  var searchBtn = doc.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentQuery !== ''){
+      showToast('已按“' + searchInput.value.trim() + '”筛选资讯');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentQuery = ''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  doc.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var num = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? num + 1 : Math.max(0, num - 1);
+      btn.setAttribute('aria-label', liked ? '取消点赞' : '点赞本文');
+    });
+  });
+
+  /* 收藏状态切换 */
+  doc.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  doc.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = doc.getElementById('subForm');
+  var subEmail = doc.getElementById('subEmail');
+  var formMsg = doc.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formMsg.textContent = '请输入有效的电子邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，感谢关注国际摄影网！';
+    showToast('订阅成功，欢迎加入创作者社区');
+    subEmail.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = doc.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航滚动高亮 */
+  var sections = ['news','about','platform','gallery','events','faq'];
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          doc.querySelectorAll('.main-nav a').forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = doc.getElementById(id);
+      if(el) obs.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
